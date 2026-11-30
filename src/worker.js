@@ -169,10 +169,10 @@ export default {
       }
     }
 
-    // Support trailing-slash legal URLs used by e-Gov Lens extension/manifests
-    const legalMatch = url.pathname.match(/^(\/(?:en|ko))?\/egov-lens\/(privacy|terms)\/?$/);
+    // Support trailing-slash legal URLs used by e-Gov Lens extension/manifests without .html redirect loop
+    const legalMatch = url.pathname.match(/^(\/(?:en|ko))?\/egov-lens\/(privacy|terms)\/$/);
     if (legalMatch) {
-      const rewritten = new URL(`${legalMatch[1] || ""}/egov-lens/${legalMatch[2]}.html`, url.origin);
+      const rewritten = new URL(`${legalMatch[1] || ""}/egov-lens/${legalMatch[2]}`, url.origin);
       return env.ASSETS.fetch(new Request(rewritten.toString(), request));
     }
 
