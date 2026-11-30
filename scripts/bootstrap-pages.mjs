@@ -31,6 +31,7 @@ const APPS = [
   "pagepace",
   "briefforge",
   "zeiro",
+  "egov-lens",
 ];
 const PAGES = ["index", "privacy", "support"];
 

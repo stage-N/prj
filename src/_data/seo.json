@@ -40,6 +40,7 @@
   ],
   "activeApps": [
     "zeiro",
+    "egov-lens",
     "rakubill",
     "zeical",
     "zaitap",
@@ -72,7 +73,7 @@
         "en": "Accounting, invoicing, and tax deadline tools built for solo corporations and freelancers in Japan",
         "ko": "일본 1인 법인과 프리랜서를 위한 경리·인보이스 청구·세무 일정 관리 도구"
       },
-      "apps": ["zeiro", "rakubill", "zeical"]
+      "apps": ["zeiro", "egov-lens", "rakubill", "zeical"]
     },
     {
       "id": "safety",
@@ -128,6 +129,108 @@
     }
   ],
   "apps": {
+    "egov-lens": {
+      "slug": "egov-lens",
+      "cluster": "business-tax",
+      "dateModified": "2026-11-30",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Chrome, Firefox",
+      "isWebApp": true,
+      "webUrl": "https://egov-lens.sta3e-n.online",
+      "appStoreUrl": null,
+      "playStoreUrl": null,
+      "githubUrl": null,
+      "ogImage": "https://sta3e-n.com/egov-lens/og-image.png",
+      "relatedApps": ["zeiro", "zeical"],
+      "relatedBlogs": [],
+      "offers": [
+        { "name": "Free (Web Delivery Inbox & ZIP Download)", "price": "0", "priceCurrency": "JPY", "billing": "free" },
+        { "name": "Monthly", "price": "980", "priceCurrency": "JPY", "billing": "P1M" },
+        { "name": "Yearly", "price": "9800", "priceCurrency": "JPY", "billing": "P1Y" },
+        { "name": "Lifetime", "price": "19800", "priceCurrency": "JPY", "billing": "one-time" }
+      ],
+      "locales": {
+        "ja": {
+          "name": "e-Gov Lens",
+          "oneLiner": "e-Gov電子送達のメッセージ一覧・ZIPダウンロードを無料で提供し、有料ライセンスで完全ブラウザ内処理（サーバー送信ゼロ）のZIP/XML/XSL公式帳票ビューア・PDF印刷・Chrome/Firefox拡張機能（セッション維持＆新着通知）を解放する実務支援ツールです。",
+          "targetAudience": "日本企業の労務・総務担当者、社会保険労務士、1人法人代表",
+          "pricingSummary": "Webメッセージ取得・ZIP保存 ¥0 / 有料ライセンス（ローカルビューア＋拡張機能）月額¥980・年額¥9,800・買切¥19,800",
+          "dataStorage": "公文書ファイルはブラウザメモリ内のみで展開（サーバー無送信）。OAuthトークンはsessionStorage、拡張設定はchrome.storage.localに保存",
+          "compliance": "e-Gov電子申請API v2（電子送達）準拠・完全ローカルXSLTサンドボックス描画",
+          "features": [
+            "e-Gov公式電子送達API（OAuth2）による送達一覧取得・ZIPダウンロード・取得完了報告（無料）",
+            "ZIPおよびXML+XSL複数ファイルのブラウザ内展開・公式帳票XSLT表示・PDF印刷（有料）",
+            "Chrome / Firefox MV3拡張機能によるe-Govマイページセッション維持（Keep-Alive）",
+            "新着メッセージおよび「要補正」ステータス変化の即時デスクトップ通知",
+            "オフラインPWA対応およびWeb・拡張機能共通の3端末ライセンス"
+          ],
+          "faqs": [
+            {
+              "q": "公文書データや個人情報が外部サーバーへ送信されませんか？",
+              "a": "はい。ZIP/XML/XSLファイルの展開・XSLT変換・PDF印刷はすべてお使いのブラウザメモリ内でのみ実行され、外部サーバーへファイルが送信・保存されることはありません。"
+            },
+            {
+              "q": "無料版と有料ライセンスの違いは何ですか？",
+              "a": "Web版ではe-Gov公式APIからのメッセージ一覧取得・ZIPダウンロード・取得完了報告、およびローカルZIP内包ファイルの取り出しまで無料で利用できます。有料ライセンスを有効化すると、Webローカル公式帳票XSLTビューア・PDF印刷とChrome/Firefox拡張機能が解放されます。"
+            },
+            {
+              "q": "1つのライセンスキーでWebと拡張機能の両方を使えますか？",
+              "a": "はい。同じライセンスキーでWebローカルビューア、Chrome、Firefoxのうち最大3台まで有効化できます。"
+            }
+          ]
+        },
+        "en": {
+          "name": "e-Gov Lens",
+          "oneLiner": "e-Gov Lens provides free e-Gov electronic delivery message listing and ZIP downloads on the Web, while paid licenses unlock a zero-upload in-browser ZIP/XML/XSL official form viewer, PDF export, and Chrome/Firefox extensions with session keep-alive and desktop alerts.",
+          "targetAudience": "HR teams, certified labor specialists, and micro-corporations in Japan",
+          "pricingSummary": "Free Web Delivery Download ¥0 / Paid License ¥980/mo, ¥9,800/yr, or ¥19,800 lifetime",
+          "dataStorage": "100% in-browser document parsing (zero server uploads); OAuth tokens in sessionStorage only",
+          "compliance": "e-Gov Electronic Delivery API v2 compatible & sandboxed XSLT rendering",
+          "features": [
+            "Free e-Gov OAuth2 electronic delivery inbox listing, ZIP download, and receipt confirmation",
+            "Paid browser-local ZIP/XML/XSL official form XSLT rendering and A4 PDF printing",
+            "Chrome & Firefox MV3 extension background session keep-alive",
+            "Instant desktop notifications for new notices and correction-required alerts",
+            "Offline-capable PWA shell and unified 3-device license across Web and extensions"
+          ],
+          "faqs": [
+            {
+              "q": "Are official documents uploaded to external servers?",
+              "a": "No. All ZIP/XML/XSL parsing, XSLT rendering, and PDF printing happen strictly in your browser memory without uploading files."
+            },
+            {
+              "q": "What is included in Free vs Paid?",
+              "a": "Free includes electronic delivery message listing, ZIP download, receipt confirmation, and raw file extraction. Paid unlocks the local XSLT official form viewer, PDF print, and browser extensions."
+            }
+          ]
+        },
+        "ko": {
+          "name": "e-Gov Lens",
+          "oneLiner": "e-Gov Lens는 웹에서 e-Gov 전자송달 메시지 목록 조회 및 ZIP 다운로드를 무료로 제공하며, 유료 라이선스로 서버 전송 없는 브라우저 내 ZIP/XML/XSL 공식 장표 뷰어·PDF 인쇄와 Chrome/Firefox 확장기능(세션 유지·신착 알림)을 함께 제공하는 실무 도구입니다.",
+          "targetAudience": "일본 기업 노무·총무 담당자, 사회보험노무사, 1인 법인 대표",
+          "pricingSummary": "웹 메시지·ZIP 다운로드 ¥0 / 유료 라이선스 월 ¥980 · 연 ¥9,800 · 매절 ¥19,800",
+          "dataStorage": "공문서 파일은 브라우저 메모리 내에서만 처리(서버 미전송), OAuth 토큰은 sessionStorage에만 보관",
+          "compliance": "일본 e-Gov 전자송달 API v2 준거 및 격리 샌드박스 XSLT 렌더링",
+          "features": [
+            "e-Gov 공식 전자송달 API(OAuth2) 기반 통지 목록 조회·ZIP 다운로드·수령 완료 보고 (무료)",
+            "로컬 ZIP 및 XML+XSL 다중 파일 브라우저 내 XSLT 공식 장표 뷰어 및 PDF 인쇄 (유료)",
+            "Chrome / Firefox MV3 확장기능을 통한 마이페이지 세션 유지(Keep-Alive)",
+            "신착 공문서 및 보정요구 상태 변경 실시간 데스크톱 알림",
+            "오프라인 PWA 지원 및 웹·확장 공용 3대 라이선스"
+          ],
+          "faqs": [
+            {
+              "q": "공문서 파일이 외부 서버로 업로드되나요?",
+              "a": "아니요. 모든 ZIP/XML/XSL 압축 해제, XSLT 변환, PDF 인쇄는 사용자 브라우저 메모리 안에서만 수행되며 서버에 저장되지 않습니다."
+            },
+            {
+              "q": "무료와 유료의 차이는 무엇인가요?",
+              "a": "무료에서는 전자송달 메시지 조회와 ZIP 다운로드·개별 파일 추출까지 제공되며, 유료 라이선스는 로컬 XSLT 공식 장표 뷰어·PDF 인쇄 및 Chrome/Firefox 확장기능을 제공합니다."
+            }
+          ]
+        }
+      }
+    },
     "zeiro": {
       "slug": "zeiro",
       "cluster": "business-tax",

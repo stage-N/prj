@@ -22,6 +22,7 @@ const PRODUCTS = new Set([
   "phraseflow-religion",
   "banjem",
   "newsprism",
+  "egov-lens",
 ]);
 
 const CATEGORY_LABEL = {

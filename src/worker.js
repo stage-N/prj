@@ -25,6 +25,7 @@ const ACTIVE_APPS = new Set([
   "stillpoint",
   "pagepace",
   "zeiro",
+  "egov-lens",
 ]);
 
 const AI_REFERRER_HOSTS = [
@@ -166,6 +167,13 @@ export default {
           return new Response(mdRes.body, { status: mdRes.status, headers });
         }
       }
+    }
+
+    // Support trailing-slash legal URLs used by e-Gov Lens extension/manifests
+    const legalMatch = url.pathname.match(/^(\/(?:en|ko))?\/egov-lens\/(privacy|terms)\/?$/);
+    if (legalMatch) {
+      const rewritten = new URL(`${legalMatch[1] || ""}/egov-lens/${legalMatch[2]}.html`, url.origin);
+      return env.ASSETS.fetch(new Request(rewritten.toString(), request));
     }
 
     const res = await env.ASSETS.fetch(request);

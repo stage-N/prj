@@ -1,0 +1,11 @@
+---
+layout: legal.njk
+pagination:
+  data: site.locales
+  size: 1
+  alias: loc
+permalink: "{% if loc.code == 'ja' %}/egov-lens/support.html{% else %}/{{ loc.code }}/egov-lens/support.html{% endif %}"
+app: "egov-lens"
+pageName: support
+eleventyExcludeFromCollections: true
+---
