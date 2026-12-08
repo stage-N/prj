@@ -23,6 +23,7 @@ const APPS = [
   "briefforge",
   "zeiro",
   "egov-lens",
+  "chotatsu-radar",
 ];
 
 const LOCALES = [

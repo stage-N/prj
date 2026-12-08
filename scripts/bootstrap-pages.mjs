@@ -32,6 +32,7 @@ const APPS = [
   "briefforge",
   "zeiro",
   "egov-lens",
+  "chotatsu-radar",
 ];
 const PAGES = ["index", "privacy", "support"];
 

@@ -1,0 +1,11 @@
+---
+layout: app.njk
+pagination:
+  data: site.locales
+  size: 1
+  alias: loc
+permalink: "{% if loc.code == 'ja' %}/chotatsu-radar/index.html{% else %}/{{ loc.code }}/chotatsu-radar/index.html{% endif %}"
+app: "chotatsu-radar"
+pageName: index
+eleventyExcludeFromCollections: true
+---

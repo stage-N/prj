@@ -26,6 +26,7 @@ const ACTIVE_APPS = new Set([
   "pagepace",
   "zeiro",
   "egov-lens",
+  "chotatsu-radar",
 ]);
 
 const AI_REFERRER_HOSTS = [

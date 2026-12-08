@@ -3,7 +3,11 @@
   "organization": {
     "id": "https://sta3e-n.com/#organization",
     "name": "株式会社stageN",
-    "alternateName": ["STAGEN", "STAGEN Inc.", "株式会社ｓｔａｇｅ　Ｎ"],
+    "alternateName": [
+      "STAGEN",
+      "STAGEN Inc.",
+      "株式会社ｓｔａｇｅ　Ｎ"
+    ],
     "url": "https://sta3e-n.com/",
     "logo": "https://sta3e-n.com/assets/og-image.png",
     "foundingDate": "2022",
@@ -41,6 +45,7 @@
   "activeApps": [
     "zeiro",
     "egov-lens",
+    "chotatsu-radar",
     "rakubill",
     "zeical",
     "zaitap",
@@ -73,7 +78,13 @@
         "en": "Accounting, invoicing, and tax deadline tools built for solo corporations and freelancers in Japan",
         "ko": "일본 1인 법인과 프리랜서를 위한 경리·인보이스 청구·세무 일정 관리 도구"
       },
-      "apps": ["zeiro", "egov-lens", "rakubill", "zeical"]
+      "apps": [
+        "zeiro",
+        "egov-lens",
+        "chotatsu-radar",
+        "rakubill",
+        "zeical"
+      ]
     },
     {
       "id": "safety",
@@ -87,7 +98,11 @@
         "en": "Practical mobile apps for WBGT heat-safety management and Japanese residence procedure DX",
         "ko": "현장 WBGT 온열질환 대책과 일본 체류 절차 DX를 지원하는 실무 모바일 앱"
       },
-      "apps": ["wbgt-recorder", "wbgt-alert", "zaitap"]
+      "apps": [
+        "wbgt-recorder",
+        "wbgt-alert",
+        "zaitap"
+      ]
     },
     {
       "id": "media-wisdom",
@@ -125,7 +140,12 @@
         "en": "Functional thinking education, early childhood games, reading pace tracking, and Japanese equity analysis",
         "ko": "함수형 사고 교육, 유아 교육 게임, 독서 페이스 측정, 일본 주식 3층 분석"
       },
-      "apps": ["fuzen", "forest-school", "pagepace", "stock-pulse"]
+      "apps": [
+        "fuzen",
+        "forest-school",
+        "pagepace",
+        "stock-pulse"
+      ]
     }
   ],
   "apps": {
@@ -141,13 +161,36 @@
       "playStoreUrl": null,
       "githubUrl": null,
       "ogImage": "https://sta3e-n.com/egov-lens/og-image.png",
-      "relatedApps": ["zeiro", "zeical"],
+      "relatedApps": [
+        "zeiro",
+        "zeical"
+      ],
       "relatedBlogs": [],
       "offers": [
-        { "name": "Free (Web Delivery Inbox & ZIP Download)", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Monthly", "price": "980", "priceCurrency": "JPY", "billing": "P1M" },
-        { "name": "Yearly", "price": "9800", "priceCurrency": "JPY", "billing": "P1Y" },
-        { "name": "Lifetime", "price": "19800", "priceCurrency": "JPY", "billing": "one-time" }
+        {
+          "name": "Free (Web Delivery Inbox & ZIP Download)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Monthly",
+          "price": "980",
+          "priceCurrency": "JPY",
+          "billing": "P1M"
+        },
+        {
+          "name": "Yearly",
+          "price": "9800",
+          "priceCurrency": "JPY",
+          "billing": "P1Y"
+        },
+        {
+          "name": "Lifetime",
+          "price": "19800",
+          "priceCurrency": "JPY",
+          "billing": "one-time"
+        }
       ],
       "locales": {
         "ja": {
@@ -243,16 +286,45 @@
       "playStoreUrl": null,
       "githubUrl": "https://github.com/ubermenschjo/zeiro",
       "ogImage": "https://sta3e-n.com/zeiro/og-image.png",
-      "relatedApps": ["rakubill", "zeical"],
+      "relatedApps": [
+        "rakubill",
+        "zeical"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-06-29-zeical/", "title": "1人法人の固定費年56万円と税カル" },
-        { "url": "/blog/2026-07-01-rakubill/", "title": "月3通の請求書と¥500買切のラクビル" }
+        {
+          "url": "/blog/2026-06-29-zeical/",
+          "title": "1人法人の固定費年56万円と税カル"
+        },
+        {
+          "url": "/blog/2026-07-01-rakubill/",
+          "title": "月3通の請求書と¥500買切のラクビル"
+        }
       ],
       "offers": [
-        { "name": "Free", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Pro (Annual)", "price": "9360", "priceCurrency": "JPY", "billing": "P1Y" },
-        { "name": "Pro (Monthly)", "price": "980", "priceCurrency": "JPY", "billing": "P1M" },
-        { "name": "Business (Annual)", "price": "23760", "priceCurrency": "JPY", "billing": "P1Y" }
+        {
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Pro (Annual)",
+          "price": "9360",
+          "priceCurrency": "JPY",
+          "billing": "P1Y"
+        },
+        {
+          "name": "Pro (Monthly)",
+          "price": "980",
+          "priceCurrency": "JPY",
+          "billing": "P1M"
+        },
+        {
+          "name": "Business (Annual)",
+          "price": "23760",
+          "priceCurrency": "JPY",
+          "billing": "P1Y"
+        }
       ],
       "locales": {
         "ja": {
@@ -372,15 +444,39 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.rakubill",
       "githubUrl": "https://github.com/ubermenschjo/rakubill",
       "ogImage": "https://sta3e-n.com/rakubill/og-image.png",
-      "relatedApps": ["zeiro", "zeical"],
+      "relatedApps": [
+        "zeiro",
+        "zeical"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-01-rakubill/", "title": "月3通の請求書と¥500買切のラクビル" },
-        { "url": "/blog/2026-06-29-zeical/", "title": "1人法人の固定費年56万円と税カル" }
+        {
+          "url": "/blog/2026-07-01-rakubill/",
+          "title": "月3通の請求書と¥500買切のラクビル"
+        },
+        {
+          "url": "/blog/2026-06-29-zeical/",
+          "title": "1人法人の固定費年56万円と税カル"
+        }
       ],
       "offers": [
-        { "name": "Free (Mobile & Web)", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Mobile Premium (One-time)", "price": "500", "priceCurrency": "JPY", "billing": "one-time" },
-        { "name": "Web Pro / Business", "price": "980", "priceCurrency": "JPY", "billing": "P1M" }
+        {
+          "name": "Free (Mobile & Web)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Mobile Premium (One-time)",
+          "price": "500",
+          "priceCurrency": "JPY",
+          "billing": "one-time"
+        },
+        {
+          "name": "Web Pro / Business",
+          "price": "980",
+          "priceCurrency": "JPY",
+          "billing": "P1M"
+        }
       ],
       "locales": {
         "ja": {
@@ -496,15 +592,39 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.zeical",
       "githubUrl": "https://github.com/ubermenschjo/zeical",
       "ogImage": "https://sta3e-n.com/zeical/og-image.png",
-      "relatedApps": ["zeiro", "rakubill"],
+      "relatedApps": [
+        "zeiro",
+        "rakubill"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-06-29-zeical/", "title": "1人法人の固定費年56万円と税カル" },
-        { "url": "/blog/2026-07-03-gsign/", "title": "2026年7月から変わる法人の電子署名——商業登記リモート署名を1人法人の視点で整理した" }
+        {
+          "url": "/blog/2026-06-29-zeical/",
+          "title": "1人法人の固定費年56万円と税カル"
+        },
+        {
+          "url": "/blog/2026-07-03-gsign/",
+          "title": "2026年7月から変わる法人の電子署名——商業登記リモート署名を1人法人の視点で整理した"
+        }
       ],
       "offers": [
-        { "name": "Free", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Pro (Annual)", "price": "980", "priceCurrency": "JPY", "billing": "P1Y" },
-        { "name": "Pro (Lifetime)", "price": "2480", "priceCurrency": "JPY", "billing": "one-time" }
+        {
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Pro (Annual)",
+          "price": "980",
+          "priceCurrency": "JPY",
+          "billing": "P1Y"
+        },
+        {
+          "name": "Pro (Lifetime)",
+          "price": "2480",
+          "priceCurrency": "JPY",
+          "billing": "one-time"
+        }
       ],
       "locales": {
         "ja": {
@@ -620,14 +740,35 @@
       "playStoreUrl": null,
       "githubUrl": "https://github.com/ubermenschjo/zaitap",
       "ogImage": "https://sta3e-n.com/zaitap/og-image.png",
-      "relatedApps": ["zeical", "zeiro"],
+      "relatedApps": [
+        "zeical",
+        "zeiro"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-03-zaitap/", "title": "在留期限の3ヶ月前から動く——外国人代表が整理した手続きリスト" }
+        {
+          "url": "/blog/2026-07-03-zaitap/",
+          "title": "在留期限の3ヶ月前から動く——外国人代表が整理した手続きリスト"
+        }
       ],
       "offers": [
-        { "name": "Applicant App (Self-filing)", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Scrivener App (Starter)", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Scrivener App (Professional)", "price": "14800", "priceCurrency": "JPY", "billing": "P1M" }
+        {
+          "name": "Applicant App (Self-filing)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Scrivener App (Starter)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Scrivener App (Professional)",
+          "price": "14800",
+          "priceCurrency": "JPY",
+          "billing": "P1M"
+        }
       ],
       "locales": {
         "ja": {
@@ -740,12 +881,23 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.wbgt.biz",
       "githubUrl": "https://github.com/ubermenschjo/wbgt-monitor",
       "ogImage": "https://sta3e-n.com/wbgt-recorder/og-image.png",
-      "relatedApps": ["wbgt-alert", "rakubill"],
+      "relatedApps": [
+        "wbgt-alert",
+        "rakubill"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-06-wbgt/", "title": "職場のWBGT記録と出発前点検——7月に分けて考える" }
+        {
+          "url": "/blog/2026-07-06-wbgt/",
+          "title": "職場のWBGT記録と出発前点検——7月に分けて考える"
+        }
       ],
       "offers": [
-        { "name": "Light Plan", "price": "3000", "priceCurrency": "JPY", "billing": "P1M" }
+        {
+          "name": "Light Plan",
+          "price": "3000",
+          "priceCurrency": "JPY",
+          "billing": "P1M"
+        }
       ],
       "locales": {
         "ja": {
@@ -858,12 +1010,22 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.wbgt.consumer",
       "githubUrl": "https://github.com/ubermenschjo/wbgt-monitor",
       "ogImage": "https://sta3e-n.com/wbgt-alert/og-image.png",
-      "relatedApps": ["wbgt-recorder"],
+      "relatedApps": [
+        "wbgt-recorder"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-06-wbgt/", "title": "職場のWBGT記録と出発前点検——7月に分けて考える" }
+        {
+          "url": "/blog/2026-07-06-wbgt/",
+          "title": "職場のWBGT記録と出発前点検——7月に分けて考える"
+        }
       ],
       "offers": [
-        { "name": "Free (Ad-supported, hidden during warnings)", "price": "0", "priceCurrency": "JPY", "billing": "free" }
+        {
+          "name": "Free (Ad-supported, hidden during warnings)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        }
       ],
       "locales": {
         "ja": {
@@ -976,14 +1138,36 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.touten",
       "githubUrl": "https://github.com/ubermenschjo/touten",
       "ogImage": "https://sta3e-n.com/touten/og-image.png",
-      "relatedApps": ["banjem", "newsprism", "phraseflow"],
+      "relatedApps": [
+        "banjem",
+        "newsprism",
+        "phraseflow"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-09-media-literacy-vision/", "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具" }
+        {
+          "url": "/blog/2026-07-09-media-literacy-vision/",
+          "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具"
+        }
       ],
       "offers": [
-        { "name": "Free", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Premium (Monthly)", "price": "980", "priceCurrency": "JPY", "billing": "P1M" },
-        { "name": "Premium (Annual)", "price": "9800", "priceCurrency": "JPY", "billing": "P1Y" }
+        {
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Premium (Monthly)",
+          "price": "980",
+          "priceCurrency": "JPY",
+          "billing": "P1M"
+        },
+        {
+          "name": "Premium (Annual)",
+          "price": "9800",
+          "priceCurrency": "JPY",
+          "billing": "P1Y"
+        }
       ],
       "locales": {
         "ja": {
@@ -1096,14 +1280,36 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.banjem",
       "githubUrl": "https://github.com/ubermenschjo/touten",
       "ogImage": "https://sta3e-n.com/banjem/og-image.png",
-      "relatedApps": ["touten", "newsprism", "phraseflow"],
+      "relatedApps": [
+        "touten",
+        "newsprism",
+        "phraseflow"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-09-media-literacy-vision/", "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具" }
+        {
+          "url": "/blog/2026-07-09-media-literacy-vision/",
+          "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具"
+        }
       ],
       "offers": [
-        { "name": "Free", "price": "0", "priceCurrency": "KRW", "billing": "free" },
-        { "name": "Premium (Monthly)", "price": "9900", "priceCurrency": "KRW", "billing": "P1M" },
-        { "name": "Premium (Annual)", "price": "99000", "priceCurrency": "KRW", "billing": "P1Y" }
+        {
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "billing": "free"
+        },
+        {
+          "name": "Premium (Monthly)",
+          "price": "9900",
+          "priceCurrency": "KRW",
+          "billing": "P1M"
+        },
+        {
+          "name": "Premium (Annual)",
+          "price": "99000",
+          "priceCurrency": "KRW",
+          "billing": "P1Y"
+        }
       ],
       "locales": {
         "ja": {
@@ -1216,14 +1422,36 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.newsprism",
       "githubUrl": "https://github.com/ubermenschjo/touten",
       "ogImage": "https://sta3e-n.com/newsprism/og-image.png",
-      "relatedApps": ["touten", "banjem", "phraseflow"],
+      "relatedApps": [
+        "touten",
+        "banjem",
+        "phraseflow"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-09-media-literacy-vision/", "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具" }
+        {
+          "url": "/blog/2026-07-09-media-literacy-vision/",
+          "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具"
+        }
       ],
       "offers": [
-        { "name": "Free", "price": "0", "priceCurrency": "USD", "billing": "free" },
-        { "name": "Premium (Monthly)", "price": "9.99", "priceCurrency": "USD", "billing": "P1M" },
-        { "name": "Premium (Annual)", "price": "99", "priceCurrency": "USD", "billing": "P1Y" }
+        {
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "billing": "free"
+        },
+        {
+          "name": "Premium (Monthly)",
+          "price": "9.99",
+          "priceCurrency": "USD",
+          "billing": "P1M"
+        },
+        {
+          "name": "Premium (Annual)",
+          "price": "99",
+          "priceCurrency": "USD",
+          "billing": "P1Y"
+        }
       ],
       "locales": {
         "ja": {
@@ -1336,14 +1564,36 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.gujeol",
       "githubUrl": "https://github.com/ubermenschjo/gujeol",
       "ogImage": "https://sta3e-n.com/phraseflow/og-image.png",
-      "relatedApps": ["stillpoint", "touten", "phraseflow-religion"],
+      "relatedApps": [
+        "stillpoint",
+        "touten",
+        "phraseflow-religion"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-09-media-literacy-vision/", "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具" }
+        {
+          "url": "/blog/2026-07-09-media-literacy-vision/",
+          "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具"
+        }
       ],
       "offers": [
-        { "name": "Free", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Premium (Web)", "price": "490", "priceCurrency": "JPY", "billing": "P1M" },
-        { "name": "Premium (App IAP)", "price": "600", "priceCurrency": "JPY", "billing": "P1M" }
+        {
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Premium (Web)",
+          "price": "490",
+          "priceCurrency": "JPY",
+          "billing": "P1M"
+        },
+        {
+          "name": "Premium (App IAP)",
+          "price": "600",
+          "priceCurrency": "JPY",
+          "billing": "P1M"
+        }
       ],
       "locales": {
         "ja": {
@@ -1456,13 +1706,30 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.gujeol.christianity",
       "githubUrl": "https://github.com/ubermenschjo/gujeol",
       "ogImage": "https://sta3e-n.com/phraseflow-christianity/og-image.png",
-      "relatedApps": ["phraseflow-religion", "phraseflow-buddhism", "phraseflow"],
+      "relatedApps": [
+        "phraseflow-religion",
+        "phraseflow-buddhism",
+        "phraseflow"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-09-media-literacy-vision/", "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具" }
+        {
+          "url": "/blog/2026-07-09-media-literacy-vision/",
+          "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具"
+        }
       ],
       "offers": [
-        { "name": "Free (with Comparison View)", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Premium", "price": "4.99", "priceCurrency": "USD", "billing": "P1M" }
+        {
+          "name": "Free (with Comparison View)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Premium",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "billing": "P1M"
+        }
       ],
       "locales": {
         "ja": {
@@ -1575,13 +1842,30 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.gujeol.buddhism",
       "githubUrl": "https://github.com/ubermenschjo/gujeol",
       "ogImage": "https://sta3e-n.com/phraseflow-buddhism/og-image.png",
-      "relatedApps": ["phraseflow-religion", "phraseflow-christianity", "phraseflow"],
+      "relatedApps": [
+        "phraseflow-religion",
+        "phraseflow-christianity",
+        "phraseflow"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-09-media-literacy-vision/", "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具" }
+        {
+          "url": "/blog/2026-07-09-media-literacy-vision/",
+          "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具"
+        }
       ],
       "offers": [
-        { "name": "Free (with Comparison View)", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Premium", "price": "4.99", "priceCurrency": "USD", "billing": "P1M" }
+        {
+          "name": "Free (with Comparison View)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Premium",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "billing": "P1M"
+        }
       ],
       "locales": {
         "ja": {
@@ -1694,13 +1978,30 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.gujeol.islam",
       "githubUrl": "https://github.com/ubermenschjo/gujeol",
       "ogImage": "https://sta3e-n.com/phraseflow-islam/og-image.png",
-      "relatedApps": ["phraseflow-religion", "phraseflow-christianity", "phraseflow"],
+      "relatedApps": [
+        "phraseflow-religion",
+        "phraseflow-christianity",
+        "phraseflow"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-09-media-literacy-vision/", "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具" }
+        {
+          "url": "/blog/2026-07-09-media-literacy-vision/",
+          "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具"
+        }
       ],
       "offers": [
-        { "name": "Free (with Comparison View)", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Premium", "price": "4.99", "priceCurrency": "USD", "billing": "P1M" }
+        {
+          "name": "Free (with Comparison View)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Premium",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "billing": "P1M"
+        }
       ],
       "locales": {
         "ja": {
@@ -1813,13 +2114,30 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.gujeol.religion",
       "githubUrl": "https://github.com/ubermenschjo/gujeol",
       "ogImage": "https://sta3e-n.com/phraseflow-religion/og-image.png",
-      "relatedApps": ["phraseflow", "phraseflow-christianity", "phraseflow-buddhism"],
+      "relatedApps": [
+        "phraseflow",
+        "phraseflow-christianity",
+        "phraseflow-buddhism"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-09-media-literacy-vision/", "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具" }
+        {
+          "url": "/blog/2026-07-09-media-literacy-vision/",
+          "title": "メディアと教養のステージ——偏りを知ってから読む、STAGENの4つの道具"
+        }
       ],
       "offers": [
-        { "name": "Free (with Comparison View)", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Premium", "price": "4.99", "priceCurrency": "USD", "billing": "P1M" }
+        {
+          "name": "Free (with Comparison View)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Premium",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "billing": "P1M"
+        }
       ],
       "locales": {
         "ja": {
@@ -1932,16 +2250,47 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.stillpoint",
       "githubUrl": "https://github.com/ubermenschjo/stillpoint",
       "ogImage": "https://sta3e-n.com/stillpoint/og-image.png",
-      "relatedApps": ["phraseflow", "pagepace"],
+      "relatedApps": [
+        "phraseflow",
+        "pagepace"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-08-04-stillpoint/", "title": "考えごとに座り、問いを重ねて深くなる内省" }
+        {
+          "url": "/blog/2026-08-04-stillpoint/",
+          "title": "考えごとに座り、問いを重ねて深くなる内省"
+        }
       ],
       "offers": [
-        { "name": "Free", "price": "0", "priceCurrency": "USD", "billing": "free" },
-        { "name": "Premium (Web Monthly)", "price": "4.99", "priceCurrency": "USD", "billing": "P1M" },
-        { "name": "Premium (App Monthly)", "price": "5.99", "priceCurrency": "USD", "billing": "P1M" },
-        { "name": "Premium (App Annual)", "price": "39.99", "priceCurrency": "USD", "billing": "P1Y" },
-        { "name": "Premium (App Lifetime)", "price": "89.99", "priceCurrency": "USD", "billing": "one-time" }
+        {
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "billing": "free"
+        },
+        {
+          "name": "Premium (Web Monthly)",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "billing": "P1M"
+        },
+        {
+          "name": "Premium (App Monthly)",
+          "price": "5.99",
+          "priceCurrency": "USD",
+          "billing": "P1M"
+        },
+        {
+          "name": "Premium (App Annual)",
+          "price": "39.99",
+          "priceCurrency": "USD",
+          "billing": "P1Y"
+        },
+        {
+          "name": "Premium (App Lifetime)",
+          "price": "89.99",
+          "priceCurrency": "USD",
+          "billing": "one-time"
+        }
       ],
       "locales": {
         "ja": {
@@ -2054,11 +2403,24 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.fuzen",
       "githubUrl": "https://github.com/ubermenschjo/fuzen",
       "ogImage": "https://sta3e-n.com/fuzen/og-image.png",
-      "relatedApps": ["forest-school", "pagepace"],
+      "relatedApps": [
+        "forest-school",
+        "pagepace"
+      ],
       "relatedBlogs": [],
       "offers": [
-        { "name": "Free (Playground + Phase 1-2)", "price": "0", "priceCurrency": "JPY", "billing": "free" },
-        { "name": "Full Unlock (One-time)", "price": "600", "priceCurrency": "JPY", "billing": "one-time" }
+        {
+          "name": "Free (Playground + Phase 1-2)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Full Unlock (One-time)",
+          "price": "600",
+          "priceCurrency": "JPY",
+          "billing": "one-time"
+        }
       ],
       "locales": {
         "ja": {
@@ -2171,12 +2533,23 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=jp.stagen.forestschool",
       "githubUrl": "https://github.com/ubermenschjo/forest-school",
       "ogImage": "https://sta3e-n.com/forest-school/og-image.png",
-      "relatedApps": ["fuzen", "pagepace"],
+      "relatedApps": [
+        "fuzen",
+        "pagepace"
+      ],
       "relatedBlogs": [
-        { "url": "/blog/2026-07-04-forest_school/", "title": "猛暑の外遊びと5分知育、もりのがっこう" }
+        {
+          "url": "/blog/2026-07-04-forest_school/",
+          "title": "猛暑の外遊びと5分知育、もりのがっこう"
+        }
       ],
       "offers": [
-        { "name": "Full App (One-time Purchase)", "price": "350", "priceCurrency": "JPY", "billing": "one-time" }
+        {
+          "name": "Full App (One-time Purchase)",
+          "price": "350",
+          "priceCurrency": "JPY",
+          "billing": "one-time"
+        }
       ],
       "locales": {
         "ja": {
@@ -2289,14 +2662,42 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.pagepace",
       "githubUrl": "https://github.com/ubermenschjo/pagepace",
       "ogImage": "https://sta3e-n.com/pagepace/og-image.png",
-      "relatedApps": ["stillpoint", "fuzen"],
+      "relatedApps": [
+        "stillpoint",
+        "fuzen"
+      ],
       "relatedBlogs": [],
       "offers": [
-        { "name": "Free", "price": "0", "priceCurrency": "USD", "billing": "free" },
-        { "name": "Premium (Web Monthly)", "price": "2.99", "priceCurrency": "USD", "billing": "P1M" },
-        { "name": "Premium (App Monthly)", "price": "3.99", "priceCurrency": "USD", "billing": "P1M" },
-        { "name": "Premium (App Annual)", "price": "24.99", "priceCurrency": "USD", "billing": "P1Y" },
-        { "name": "Premium (App Lifetime)", "price": "59.99", "priceCurrency": "USD", "billing": "one-time" }
+        {
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "billing": "free"
+        },
+        {
+          "name": "Premium (Web Monthly)",
+          "price": "2.99",
+          "priceCurrency": "USD",
+          "billing": "P1M"
+        },
+        {
+          "name": "Premium (App Monthly)",
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "billing": "P1M"
+        },
+        {
+          "name": "Premium (App Annual)",
+          "price": "24.99",
+          "priceCurrency": "USD",
+          "billing": "P1Y"
+        },
+        {
+          "name": "Premium (App Lifetime)",
+          "price": "59.99",
+          "priceCurrency": "USD",
+          "billing": "one-time"
+        }
       ],
       "locales": {
         "ja": {
@@ -2409,10 +2810,18 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.stagen.stockpulse",
       "githubUrl": "https://github.com/ubermenschjo/stock-pulse",
       "ogImage": "https://sta3e-n.com/stock-pulse/og-image.png",
-      "relatedApps": ["zeiro", "zeical"],
+      "relatedApps": [
+        "zeiro",
+        "zeical"
+      ],
       "relatedBlogs": [],
       "offers": [
-        { "name": "Free Tier (Up to 30 stocks)", "price": "0", "priceCurrency": "JPY", "billing": "free" }
+        {
+          "name": "Free Tier (Up to 30 stocks)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        }
       ],
       "locales": {
         "ja": {
@@ -2508,6 +2917,119 @@
             {
               "q": "포트폴리오 데이터는 어디에 저장되나요?",
               "a": "모바일 앱에서는 기기 내 SQLite에만 저장됩니다."
+            }
+          ]
+        }
+      }
+    },
+    "chotatsu-radar": {
+      "slug": "chotatsu-radar",
+      "cluster": "business-tax",
+      "dateModified": "2026-11-30",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "isWebApp": true,
+      "webUrl": "https://radar.sta3e-n.online",
+      "appStoreUrl": null,
+      "playStoreUrl": null,
+      "githubUrl": null,
+      "ogImage": "https://sta3e-n.com/chotatsu-radar/og-image.png",
+      "relatedApps": [
+        "zeiro",
+        "egov-lens",
+        "rakubill"
+      ],
+      "relatedBlogs": [],
+      "offers": [
+        {
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        },
+        {
+          "name": "Pro Monthly",
+          "price": "2980",
+          "priceCurrency": "JPY",
+          "billing": "P1M"
+        },
+        {
+          "name": "Pro Yearly",
+          "price": "29800",
+          "priceCurrency": "JPY",
+          "billing": "P1Y"
+        }
+      ],
+      "locales": {
+        "ja": {
+          "name": "調達レーダー",
+          "oneLiner": "調達ポータル（GEPSオープンカウンター少額）およびビジネスチャンス・ナビ（BCN）のIT案件を毎朝自動収集・仕様書要約し、18,000+件の実落札相場（P25・中央値・P75）とCRLF厳守のBCN 300文字エントリー文を生成する1人法人向けSaaSです。",
+          "targetAudience": "1人法人・小規模IT開発会社・Web制作会社",
+          "pricingSummary": "Free ¥0（月3件要約・生成） / Pro 月額¥2,980・年額¥29,800（税別）",
+          "dataStorage": "公開調達情報・企業プロフィール・暗号化済み通知WebhookのみをCloudflare D1/R2に保存。GビズIDやBCNのログイン情報は非保存。",
+          "compliance": "非ログイン公開データのみ収集・特定商取引法に基づく表記・適格請求書対応",
+          "features": [
+            "平日毎朝08:00 JSTにGEPS・BCNの新着IT案件を自動選別してEmail/Slack配信",
+            "仕様書PDF/ZIP/DOCX/XLSXの1分AI構造化要約とリスクバッジ判定",
+            "18,000+件の実落札データに基づくP25・中央値・P75相場ハブ（https://radar.sta3e-n.online/market）と実務ガイド（https://radar.sta3e-n.online/guides）を公開",
+            "BCN 300文字制限（CRLF 2文字換算）をサーバー検証するエントリー文生成"
+          ],
+          "faqs": [
+            {
+              "q": "GビズIDやBCNのログイン情報を登録する必要はありますか？",
+              "a": "いいえ。本サービスは公開データのみを収集・分析するため、利用者の外部ポータル認証情報は一切取得・保存しません。"
+            },
+            {
+              "q": "無料プランとProプランの違いは何ですか？",
+              "a": "無料プランは公開相場ページの無制限閲覧と月3件までの詳細要約・提案文生成、週1回の通知を提供します。Proプラン（月額¥2,980税別）で無制限利用と平日毎朝08:00のリアルタイム通知が解放されます。"
+            }
+          ]
+        },
+        "en": {
+          "name": "Chotatsu Radar",
+          "oneLiner": "AI procurement radar & award price intelligence SaaS for solo corporations and small IT teams in Japan. Summarizes GEPS Open Counter and BCN IT tenders every weekday morning with P25–P75 award benchmarks and CRLF-validated 300-character entry drafts.",
+          "targetAudience": "Solo corporations and small IT/Web development companies in Japan",
+          "pricingSummary": "Free ¥0 (3 summaries/drafts per month) / Pro ¥2,980/mo or ¥29,800/yr",
+          "dataStorage": "Stores company profile and encrypted notification webhooks in Cloudflare D1. Never stores gBizID or BCN credentials.",
+          "compliance": "Public non-authenticated tender data only; Japanese commercial disclosure & Stripe qualified invoices supported",
+          "features": [
+            "Weekday 08:00 JST personalized Email & Slack procurement briefings",
+            "Automated spec parsing and summarization across PDF, ZIP, DOCX, and XLSX",
+            "P25, median, and P75 historical contract price benchmarks from 18,000+ awards",
+            "Server-verified CRLF 300-character BCN entry draft generator"
+          ],
+          "faqs": [
+            {
+              "q": "Do I need to enter my gBizID or BCN password?",
+              "a": "No. Chotatsu Radar only processes publicly accessible procurement listings and never asks for or stores portal credentials."
+            },
+            {
+              "q": "What is included in the Free plan?",
+              "a": "Unlimited access to public market benchmarks plus 3 spec summaries and 3 AI entry drafts per month."
+            }
+          ]
+        },
+        "ko": {
+          "name": "Chotatsu Radar (조달 레이더)",
+          "oneLiner": "일본 정부 조달포털(GEPS) 오픈카운터와 비즈니스찬스·내비(BCN)의 IT 공고를 매일 아침 수집·요약하고, 18,000+건 실낙찰 시세(P25·중앙값·P75) 및 CRLF 300자 엔트리 문구를 자동 생성하는 1인 법인·소규모 IT 개발사 대상 SaaS입니다.",
+          "targetAudience": "일본 1인 법인 및 소규모 IT/웹 개발사",
+          "pricingSummary": "Free ¥0 (월 3건 요약·생성) / Pro 월 ¥2,980 · 연 ¥29,800 (세별)",
+          "dataStorage": "회사 프로필 및 암호화된 알림 Webhook만 저장하며 G비즈ID·BCN 로그인 정보는 일절 저장하지 않습니다.",
+          "compliance": "비로그인 공개 데이터만 수집·일본 특정상거래법 및 적격청구서 대응",
+          "features": [
+            "평일 오전 08:00 JST 맞춤 Email/Slack 조달 브리핑 발송",
+            "사양서 PDF/ZIP/DOCX/XLSX 구조화 요약 및 리스크 배지 자동 판정",
+            "단가계약 제외 18,000+건 실낙찰 데이터 기반 P25·중앙값·P75 시세 매칭",
+            "BCN CRLF 300자 제한 서버 검증 포함 엔트리 제안문 원클릭 생성"
+          ],
+          "faqs": [
+            {
+              "q": "G비즈ID나 BCN 로그인 계정을 입력해야 하나요?",
+              "a": "아니요. 공개 목록과 사양서만 수집하므로 외부 포털 비밀번호나 쿠키는 절대 수집·저장하지 않습니다."
+            },
+            {
+              "q": "무료 플랜으로 무엇을 할 수 있나요?",
+              "a": "공개 시세 조회 무제한과 월 3건의 사양서 요약·BCN 300자 제안문 생성, 주 1회 요약 알림을 이용할 수 있습니다."
             }
           ]
         }

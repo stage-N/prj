@@ -1878,5 +1878,47 @@
         "ogDesc": ""
       }
     }
+  },
+  "chotatsu-radar": {
+    "en": {
+      "index": {
+        "title": "Chotatsu Radar | AI Procurement Radar & Award Price Intelligence",
+        "desc": "Daily GEPS Open Counter and BCN IT tender summaries, 18,000+ award benchmarks, and CRLF-validated 300-char entry drafts.",
+        "ogTitle": "Chotatsu Radar - AI Procurement Radar for Small IT Studios",
+        "ogDesc": "Review matched Japanese public & BCN IT tenders in 5 minutes every morning."
+      },
+      "privacy": {
+        "title": "Privacy Policy | Chotatsu Radar",
+        "desc": "Privacy policy and zero-credential handling for Chotatsu Radar.",
+        "ogTitle": "Privacy Policy | Chotatsu Radar",
+        "ogDesc": ""
+      },
+      "support": {
+        "title": "Support & FAQ | Chotatsu Radar",
+        "desc": "Support and FAQ for Chotatsu Radar.",
+        "ogTitle": "Support & FAQ | Chotatsu Radar",
+        "ogDesc": ""
+      }
+    },
+    "ko": {
+      "index": {
+        "title": "Chotatsu Radar (조달 레이더) | 일본 1인 법인용 AI 조달 & 낙찰 시세 SaaS",
+        "desc": "매일 아침 GEPS 오픈카운터와 BCN IT 공고 사양서를 요약하고 실낙찰 시세와 CRLF 300자 제안문을 생성합니다.",
+        "ogTitle": "Chotatsu Radar - AI 조달 공고 & 낙찰 시세 레이더",
+        "ogDesc": "고액 입찰 툴 대신 월 ¥2,980으로 매일 아침 5분 응찰 판단."
+      },
+      "privacy": {
+        "title": "개인정보 처리방침 | Chotatsu Radar",
+        "desc": "조달 레이더의 개인정보 처리방침 안내.",
+        "ogTitle": "개인정보 처리방침 | Chotatsu Radar",
+        "ogDesc": ""
+      },
+      "support": {
+        "title": "지원 및 FAQ | Chotatsu Radar",
+        "desc": "조달 레이더 지원 및 자주 묻는 질문.",
+        "ogTitle": "지원 및 FAQ | Chotatsu Radar",
+        "ogDesc": ""
+      }
+    }
   }
 }

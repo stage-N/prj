@@ -23,6 +23,7 @@ const PRODUCTS = new Set([
   "banjem",
   "newsprism",
   "egov-lens",
+  "chotatsu-radar",
 ]);
 
 const CATEGORY_LABEL = {

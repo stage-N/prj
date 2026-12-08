@@ -1,0 +1,11 @@
+---
+layout: legal.njk
+pagination:
+  data: site.locales
+  size: 1
+  alias: loc
+permalink: "{% if loc.code == 'ja' %}/chotatsu-radar/support.html{% else %}/{{ loc.code }}/chotatsu-radar/support.html{% endif %}"
+app: "chotatsu-radar"
+pageName: support
+eleventyExcludeFromCollections: true
+---
