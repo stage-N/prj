@@ -37,8 +37,8 @@
   {% endfor %}
   <link rel="alternate" hreflang="x-default" href="{{ pagePath | absoluteUrl }}">
   <link rel="icon" href="/assets/branding/logo-symbol.svg" type="image/svg+xml">
-  <style>{% include "css/lang-switcher.css" %}</style>
   <style>{% include "css/message.css" %}</style>
+  <style>{% include "css/site-header.css" %}</style>
   {% set ldJson = {
     pageType: "message",
     locale: locale,
@@ -50,9 +50,10 @@
   } | jsonLd %}
   {% if ldJson %}<script type="application/ld+json">{{ ldJson | safe }}</script>{% endif %}
 </head>
-<body class="message-shell">
-  {% include "partials/lang-switcher.njk" %}
-  {% include "partials/message-nav.njk" %}
+<body class="message-shell has-stagen-header">
+  {% set navSection = "message" %}
+  {% set showLangSwitcher = true %}
+  {% include "partials/site-header.njk" %}
   <main class="message-main">
     {{ content | safe }}
   </main>
@@ -60,5 +61,6 @@
     <p><a href="{{ prefix }}/">STAGEN</a> · <a href="{{ prefix }}/message/">{{ m.navMessage }}</a></p>
     <p>&copy; 2026 STAGEN</p>
   </footer>
+  <script src="/assets/js/site-header.js" defer></script>
 </body>
 </html>

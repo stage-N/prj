@@ -60,7 +60,9 @@ Eleventy 3 (`eleventy.config.js`)
   src/_includes/bodies/{slug}-{page}[.{en|ko}].html  → 실제 본문
   src/_data/pages/{slug}.json  → title/og/styles (ja 기본)
   src/_data/i18n.json          → en/ko 메타·카피
-  src/_data/seo.json           → 회사/클러스터/활성 19개 앱 SEO·AI(GEO) 팩트 SSOT
+  src/_data/siteNav.json       → 통합 헤더·서브메뉴·브레드크럼 다국어 SSOT
+  src/_data/seo.json           → 회사/클러스터/활성 앱 SEO·AI(GEO) 팩트 SSOT
+  src/_includes/partials/{site-header,app-breadcrumb}.njk + css/site-header.css + assets/js/site-header.js → 전 페이지 공통 내비게이션
   src/_lib/jsonld.js           → @id 연결 Schema.org JSON-LD 그래프 생성
   src/pages/{robots.txt,sitemap.xml,llms.txt,llms-full.txt,site-md,app-md,blog-feed.xml}.njk
   {slug}/**.{png,svg}          → passthrough (아이콘·OG·스크린샷)

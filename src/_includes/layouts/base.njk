@@ -77,10 +77,10 @@
   <link rel="alternate" hreflang="x-default" href="{{ pagePath | absoluteUrl }}">
   {% endif %}
   <link rel="icon" href="{{ iconHref }}" type="{% if '.svg' in iconHref %}image/svg+xml{% else %}image/png{% endif %}">
-  <style>{% include "css/lang-switcher.css" %}</style>
   {% if meta.styles %}<style>{{ meta.styles | safe }}</style>{% endif %}
   {% if app %}<style>{% include "css/app-hero.css" %}</style>{% endif %}
   {% if app and not isDeprecated and pageName == "index" %}<style>{% include "css/ai-seo.css" %}</style>{% endif %}
+  <style>{% include "css/site-header.css" %}</style>
   {% set ldJson = {
     pageType: "app" if app else "site-index",
     locale: locale,
@@ -94,8 +94,12 @@
   } | jsonLd %}
   {% if ldJson %}<script type="application/ld+json">{{ ldJson | safe }}</script>{% endif %}
 </head>
-<body>
-  {% include "partials/lang-switcher.njk" %}
+<body class="has-stagen-header{% if app and pageName != 'index' and pageName != 'pro' %} app-doc-page{% endif %}">
+  {% set prefix = "" if locale == "ja" else "/" ~ locale %}
+  {% set navSection = "products" if app else "home" %}
+  {% set showLangSwitcher = true %}
+  {% include "partials/site-header.njk" %}
   {{ content | safe }}
+  <script src="/assets/js/site-header.js" defer></script>
 </body>
 </html>

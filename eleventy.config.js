@@ -92,6 +92,12 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("isDeprecatedApp", (slug) => DEPRECATED_SET.has(slug));
   eleventyConfig.addFilter("hasLocalizedBody", (baseName, locale) => hasLocalizedBody(baseName, locale));
+  eleventyConfig.addFilter("appDisplayName", (slug, locale, seo, pages, i18n) => {
+    const seoLoc = seo?.apps?.[slug]?.locales?.[locale] || seo?.apps?.[slug]?.locales?.ja;
+    if (seoLoc?.name) return seoLoc.name;
+    const title = i18n?.[slug]?.[locale]?.index?.title || pages?.[slug]?.index?.title || slug;
+    return String(title).split(/[|｜\-–—]/)[0].trim() || slug;
+  });
 
   eleventyConfig.addFilter("fallbackDesc", (app, pageName, locale, seo) => {
     const appLoc = seo?.apps?.[app]?.locales?.[locale] || seo?.apps?.[app]?.locales?.ja;
@@ -144,17 +150,17 @@ export default function (eleventyConfig) {
     return fs.readFileSync(resolveBodyPath(baseName, locale), "utf8");
   });
 
-  // ponytail: wrap app body in <main id="main-content"> before <footer>, injecting optional AI/SEO sections inside <main>
-  eleventyConfig.addNunjucksAsyncShortcode("renderAppBody", async (baseName, locale, injectBeforeFooter = "") => {
+  // ponytail: wrap app body in <main id="main-content"> before <footer>, injecting optional AI/SEO sections and breadcrumbs inside <main>
+  eleventyConfig.addNunjucksAsyncShortcode("renderAppBody", async (baseName, locale, injectBeforeFooter = "", prependInsideMain = "", fallbackFooter = "") => {
     const raw = fs.readFileSync(resolveBodyPath(baseName, locale), "utf8");
     const footerMatch = raw.match(/(?:<!--[\s\S]*?-->\s*)?<footer\b/i);
     if (footerMatch && typeof footerMatch.index === "number") {
       const idx = raw.toLowerCase().lastIndexOf("<footer");
       const before = raw.slice(0, idx);
       const after = raw.slice(idx);
-      return `<main id="main-content">\n${before}\n${injectBeforeFooter}\n</main>\n${after}`;
+      return `<main id="main-content">\n${prependInsideMain}\n${before}\n${injectBeforeFooter}\n</main>\n${after}`;
     }
-    return `<main id="main-content">\n${raw}\n${injectBeforeFooter}\n</main>`;
+    return `<main id="main-content">\n${prependInsideMain}\n${raw}\n${injectBeforeFooter}\n</main>\n${fallbackFooter}`;
   });
 
   // ponytail: blog list + posts use absolute /assets/ in templates; no transform needed

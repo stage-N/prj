@@ -1,4 +1,6 @@
 ---
 layout: base.njk
 ---
-{% renderAppBody app ~ "-" ~ pageName, loc.code, "" %}
+{% set locale = loc.code %}
+{% set breadcrumbHtml %}{% include "partials/app-breadcrumb.njk" %}{% endset %}
+{% renderAppBody app ~ "-" ~ pageName, loc.code, "", breadcrumbHtml, "" %}

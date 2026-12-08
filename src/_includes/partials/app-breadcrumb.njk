@@ -1,0 +1,11 @@
+{% set nav = siteNav[locale] or siteNav.ja %}
+{% set locPrefix = "" if locale == "ja" else "/" ~ locale %}
+{% set displayName = app | appDisplayName(locale, seo, pages, i18n) %}
+{% set pageLabel = nav.pageLabels[pageName] or pageName %}
+<nav class="stagen-app-breadcrumb" aria-label="{{ nav.breadcrumbAria }}">
+  <ol>
+    <li><a href="{{ locPrefix }}/">STAGEN</a></li>
+    <li><a href="{{ locPrefix }}/{{ app }}/">{{ displayName }}</a></li>
+    <li aria-current="page">{{ pageLabel }}</li>
+  </ol>
+</nav>

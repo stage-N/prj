@@ -134,6 +134,14 @@ for (const file of htmlFiles) {
   if (html.includes("/assets/branding/favicon.png")) {
     fail(`${rel}: references missing /assets/branding/favicon.png`);
   }
+  for (const navToken of ['id="stagenHeader"', 'id="stagen-site-menu"', 'id="stagen-company-submenu"']) {
+    if (!html.includes(navToken)) {
+      fail(`${rel}: missing unified header token ${navToken}`);
+    }
+  }
+  if (html.includes('href="/en/blog/"') || html.includes('href="/ko/blog/"')) {
+    fail(`${rel}: contains invalid localized blog href`);
+  }
 
   const sanitizedForNg = html.replace(/申請代行は行いません/g, "");
   for (const ng of NG_TERMS) {
@@ -162,6 +170,19 @@ for (const file of htmlFiles) {
   const locale = isEnOrKo ? parts[0] : "ja";
   const appSlug = isEnOrKo ? parts[1] : parts[0];
   const fileName = parts[parts.length - 1];
+
+  const expectedLogoHref = locale === "ja" ? "/" : `/${locale}/`;
+  if (!html.includes(`<a class="stagen-header-logo" href="${expectedLogoHref}">`)) {
+    fail(`${rel}: header logo missing locale-aware home href ${expectedLogoHref}`);
+  }
+  if (
+    appSlug &&
+    !["blog", "contact", "message", "security-policy", "index.html"].includes(appSlug) &&
+    ["privacy.html", "support.html", "terms.html", "pro.html"].includes(fileName) &&
+    !html.includes('class="stagen-app-breadcrumb"')
+  ) {
+    fail(`${rel}: product subpage missing breadcrumb`);
+  }
 
   if (DEPRECATED_APPS.has(appSlug)) {
     if (!/<meta name="robots" content="noindex, follow">/.test(html)) {

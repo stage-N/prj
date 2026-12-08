@@ -8,4 +8,27 @@ layout: base.njk
 {% else %}
   {% set aiBlocks = "" %}
 {% endif %}
-{% renderAppBody app ~ "-" ~ pageName, loc.code, aiBlocks %}
+{% if pageName != "index" %}
+  {% set breadcrumbHtml %}{% include "partials/app-breadcrumb.njk" %}{% endset %}
+{% else %}
+  {% set breadcrumbHtml = "" %}
+{% endif %}
+{% if pageName == "index" %}
+  {% set locPrefix = "" if locale == "ja" else "/" ~ locale %}
+  {% set nav = siteNav[locale] or siteNav.ja %}
+  {% set fallbackFooterHtml %}
+<footer class="stagen-app-fallback-footer">
+  <p>&copy; 2026 STAGEN</p>
+  <div class="links">
+    <a href="{{ locPrefix }}/">STAGEN</a>
+    <a href="{{ locPrefix }}/#products">{{ nav.products }}</a>
+    <a href="privacy.html">{{ nav.pageLabels.privacy }}</a>
+    <a href="support.html">{{ nav.pageLabels.support }}</a>
+    <a href="{{ locPrefix }}/contact/">{{ nav.contact }}</a>
+  </div>
+</footer>
+  {% endset %}
+{% else %}
+  {% set fallbackFooterHtml = "" %}
+{% endif %}
+{% renderAppBody app ~ "-" ~ pageName, loc.code, aiBlocks, breadcrumbHtml, fallbackFooterHtml %}

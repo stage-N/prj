@@ -1,0 +1,482 @@
+/* Unified STAGEN site header, responsive popover navigation, breadcrumb & fallback footer */
+body.has-stagen-header {
+  margin: 0;
+}
+
+body.app-doc-page {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+body.app-doc-page > main#main-content {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+body.app-doc-page > main#main-content > .container {
+  max-width: none;
+  padding: 0;
+}
+
+.stagen-header {
+  position: sticky;
+  top: 0;
+  z-index: 150;
+  background: rgba(254, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e8e8e8;
+  font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  line-height: 1.4;
+  color: #333333;
+  transition: box-shadow 0.2s ease;
+}
+
+.stagen-header.is-scrolled {
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+}
+
+.stagen-header.is-measuring *,
+.stagen-header.is-measuring *::before,
+.stagen-header.is-measuring *::after {
+  transition: none !important;
+}
+
+.stagen-header *,
+.stagen-header *::before,
+.stagen-header *::after {
+  box-sizing: border-box;
+}
+
+.stagen-header ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.stagen-header li {
+  margin: 0;
+  padding: 0;
+}
+
+.stagen-header a {
+  text-decoration: none;
+}
+
+.stagen-header-inner {
+  max-inline-size: 1120px;
+  margin-inline: auto;
+  padding-inline: 20px;
+  min-block-size: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.stagen-header-inner > * {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.stagen-header-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #333333;
+  padding-block: 4px;
+  border-radius: 6px;
+}
+
+.stagen-header-logo img {
+  display: block;
+  height: 26px;
+  width: auto;
+}
+
+.stagen-menu-button {
+  anchor-name: --stagen-menu-button;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: 1px solid #d9e0de;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #333333;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.stagen-menu-button:hover {
+  border-color: #15b788;
+  color: #0d8a67;
+}
+
+.stagen-site-menu {
+  position: fixed;
+  inset: auto;
+  inset-block-start: 4.25rem;
+  inset-block-start: anchor(--stagen-menu-button bottom);
+  inset-inline-end: 1rem;
+  inline-size: min(86dvw, 22rem);
+  max-inline-size: calc(100dvw - 2rem);
+  block-size: fit-content;
+  max-block-size: calc(100dvh - 5.5rem);
+  margin: 0;
+  margin-block-start: 0.5rem;
+  padding: 10px;
+  overflow: auto;
+  background: #feffff;
+  border: 1px solid #e2e8e6;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  color: #333333;
+}
+
+@supports not selector(:popover-open) {
+  .stagen-header [popover]:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+.stagen-site-menu a,
+.stagen-dropdown-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #333333;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+  position: relative;
+}
+
+.stagen-site-menu a:hover,
+.stagen-dropdown-trigger:hover {
+  color: #0d8a67;
+  background: rgba(21, 183, 136, 0.08);
+}
+
+.stagen-chevron {
+  flex-shrink: 0;
+  transition: transform 0.16s ease;
+}
+
+.stagen-dropdown-trigger[aria-expanded="true"] .stagen-chevron {
+  transform: rotate(180deg);
+}
+
+.stagen-dropdown-list {
+  padding-inline-start: 12px;
+  margin-block: 4px 6px;
+  border-inline-start: 2px solid #e5ece9;
+}
+
+.stagen-dropdown-list[hidden] {
+  display: none;
+}
+
+.stagen-dropdown-list a {
+  padding: 8px 12px;
+  font-size: 0.88rem;
+  color: #4b5563;
+}
+
+/* Current page & parent indicators (non-color + color >= 4.5:1) */
+.stagen-site-menu a[aria-current="page"],
+.stagen-site-menu [data-current-parent="true"] {
+  color: #0d8a67;
+  font-weight: 700;
+  background: rgba(21, 183, 136, 0.1);
+  box-shadow: inset 3px 0 0 #0d8a67;
+}
+
+.stagen-header :is(a, button):focus-visible {
+  outline: 2px solid #1395ba;
+  outline-offset: 2px;
+}
+
+/* Language switcher in narrow popover */
+.stagen-lang-item {
+  margin-block-start: 8px;
+  padding-block-start: 10px;
+  border-block-start: 1px solid #e8eceb;
+}
+
+.stagen-lang-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-inline: 8px;
+}
+
+.stagen-lang-group a {
+  display: inline-flex;
+  width: auto;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #1395ba;
+  border-radius: 6px;
+}
+
+.stagen-lang-group a:hover {
+  background: rgba(19, 149, 186, 0.08);
+  color: #0f7696;
+}
+
+.stagen-lang-current {
+  display: inline-flex;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #222222;
+  background: #f1f5f4;
+  border-radius: 6px;
+}
+
+/* Wide inline layout */
+.stagen-header.is-wide .stagen-menu-button {
+  display: none;
+}
+
+.stagen-header.is-wide .stagen-site-menu {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: auto;
+  max-block-size: none;
+  overflow: visible;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.stagen-header.is-wide .stagen-site-menu::backdrop {
+  display: none;
+}
+
+.stagen-header.is-wide .stagen-site-menu > li > a,
+.stagen-header.is-wide .stagen-dropdown-trigger {
+  display: inline-flex;
+  justify-content: center;
+  width: auto;
+  padding: 8px 10px;
+  font-size: 0.875rem;
+  color: #555555;
+}
+
+.stagen-header.is-wide .stagen-site-menu > li > a[aria-current="page"],
+.stagen-header.is-wide .stagen-site-menu > li > [data-current-parent="true"] {
+  color: #0d8a67;
+  font-weight: 700;
+  background: transparent;
+  box-shadow: none;
+}
+
+.stagen-header.is-wide .stagen-site-menu > li > a[aria-current="page"]::after,
+.stagen-header.is-wide .stagen-site-menu > li > [data-current-parent="true"]::after {
+  content: "";
+  position: absolute;
+  inset-inline: 10px;
+  inset-block-end: 2px;
+  block-size: 2px;
+  background: #0d8a67;
+  border-radius: 2px;
+}
+
+.stagen-header.is-wide .stagen-dropdown-list {
+  padding: 0;
+  margin: 0;
+  border-inline-start: 0;
+}
+
+.stagen-header.is-wide .stagen-dropdown-list[popover] {
+  position: absolute;
+  position-area: block-end span-inline-end;
+  position-try-fallbacks: flip-block, flip-inline;
+  inset: auto;
+  height: auto;
+  inline-size: max-content;
+  min-inline-size: 13.5rem;
+  margin: 0;
+  margin-block-start: 0.5rem;
+  padding: 8px;
+  border: 1px solid #e2e8e6;
+  border-radius: 12px;
+  background: #feffff;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  overflow: visible;
+}
+
+.stagen-header.is-wide .stagen-dropdown-list::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 100%;
+  block-size: 0.5rem;
+}
+
+.stagen-header.is-wide .stagen-dropdown-list:not(:is(:popover-open, .\:popover-open)) {
+  display: none;
+}
+
+.stagen-header.is-wide .stagen-dropdown-list:is(:popover-open, .\:popover-open) {
+  display: grid;
+  gap: 2px;
+}
+
+@supports not (position-area: block-end) {
+  .stagen-header.is-wide .stagen-dropdown-list[popover] {
+    position: fixed;
+    margin: 0;
+  }
+}
+
+.stagen-header.is-wide .stagen-lang-item {
+  margin-block-start: 0;
+  padding-block-start: 0;
+  border-block-start: 0;
+  margin-inline-start: 8px;
+  padding-inline-start: 12px;
+  border-inline-start: 1px solid #e5e8e7;
+}
+
+.stagen-header.is-wide .stagen-lang-group {
+  gap: 4px;
+  padding-inline: 0;
+}
+
+.stagen-header.is-wide .stagen-lang-group a,
+.stagen-header.is-wide .stagen-lang-current {
+  font-size: 0.78rem;
+  padding: 4px 6px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .stagen-header:not(.is-wide) .stagen-site-menu[popover],
+  .stagen-header.is-wide .stagen-dropdown-list[popover] {
+    opacity: 0;
+    translate: 0 -0.25rem;
+    transition: opacity 0.14s ease, translate 0.14s ease, display 0.14s, overlay 0.14s;
+    transition-behavior: allow-discrete;
+  }
+
+  .stagen-header:not(.is-wide) .stagen-site-menu[popover]:is(:popover-open, .\:popover-open),
+  .stagen-header.is-wide .stagen-dropdown-list[popover]:is(:popover-open, .\:popover-open) {
+    opacity: 1;
+    translate: 0 0;
+    @starting-style {
+      opacity: 0;
+      translate: 0 -0.25rem;
+    }
+  }
+}
+
+@media (forced-colors: active) {
+  .stagen-header {
+    border-bottom: 1px solid CanvasText;
+  }
+  .stagen-site-menu[popover],
+  .stagen-header.is-wide .stagen-dropdown-list[popover] {
+    border: 1px solid CanvasText;
+  }
+  .stagen-header.is-wide .stagen-site-menu > li > a[aria-current="page"]::after,
+  .stagen-header.is-wide .stagen-site-menu > li > [data-current-parent="true"]::after {
+    background: Highlight;
+  }
+}
+
+/* Product subpage breadcrumb */
+.stagen-app-breadcrumb {
+  margin: 0 0 20px;
+  font-size: 0.84rem;
+  color: #666666;
+}
+
+body:not(.app-doc-page) > main#main-content > .stagen-app-breadcrumb {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 20px;
+}
+
+.stagen-app-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.stagen-app-breadcrumb li {
+  margin: 0;
+  padding: 0;
+}
+
+.stagen-app-breadcrumb li + li::before {
+  content: "›";
+  margin-inline-end: 6px;
+  color: #999999;
+}
+
+.stagen-app-breadcrumb a {
+  color: #1395ba;
+  text-decoration: none;
+}
+
+.stagen-app-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.stagen-app-breadcrumb li[aria-current="page"] {
+  color: #333333;
+  font-weight: 600;
+}
+
+/* Fallback footer for app LPs without a native <footer> */
+.stagen-app-fallback-footer {
+  text-align: center;
+  padding: 32px 20px;
+  border-top: 1px solid #eeeeee;
+  font-size: 0.85rem;
+  color: #777777;
+  background: #feffff;
+}
+
+.stagen-app-fallback-footer .links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  margin-top: 8px;
+}
+
+.stagen-app-fallback-footer a {
+  color: #1395ba;
+  text-decoration: none;
+}
+
+.stagen-app-fallback-footer a:hover {
+  text-decoration: underline;
+}

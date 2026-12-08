@@ -1,0 +1,71 @@
+{
+  "ja": {
+    "ariaLabel": "メインナビゲーション",
+    "menuLabel": "メニュー",
+    "home": "ホーム",
+    "company": "会社案内",
+    "vision": "ビジョン",
+    "roadmap": "ロードマップ",
+    "services": "事業内容",
+    "about": "会社概要",
+    "purpose": "事業目的",
+    "security": "情報セキュリティ基本方針",
+    "products": "プロダクト",
+    "message": "代表メッセージ",
+    "blog": "ブログ",
+    "contact": "お問い合わせ",
+    "breadcrumbAria": "パンくずリスト",
+    "pageLabels": {
+      "privacy": "プライバシーポリシー",
+      "support": "サポート",
+      "terms": "利用規約",
+      "pro": "Pro"
+    }
+  },
+  "en": {
+    "ariaLabel": "Primary navigation",
+    "menuLabel": "Menu",
+    "home": "Home",
+    "company": "Company",
+    "vision": "Vision",
+    "roadmap": "Roadmap",
+    "services": "Services",
+    "about": "About",
+    "purpose": "Corporate Purpose",
+    "security": "Security Policy",
+    "products": "Products",
+    "message": "Message",
+    "blog": "Blog",
+    "contact": "Contact",
+    "breadcrumbAria": "Breadcrumb",
+    "pageLabels": {
+      "privacy": "Privacy Policy",
+      "support": "Support",
+      "terms": "Terms of Service",
+      "pro": "Pro"
+    }
+  },
+  "ko": {
+    "ariaLabel": "주 내비게이션",
+    "menuLabel": "메뉴",
+    "home": "홈",
+    "company": "회사 안내",
+    "vision": "비전",
+    "roadmap": "로드맵",
+    "services": "사업 내용",
+    "about": "회사 소개",
+    "purpose": "사업 목적",
+    "security": "정보보안 기본방침",
+    "products": "제품",
+    "message": "대표 인사",
+    "blog": "블로그",
+    "contact": "문의",
+    "breadcrumbAria": "현재 위치",
+    "pageLabels": {
+      "privacy": "개인정보 처리방침",
+      "support": "지원",
+      "terms": "이용약관",
+      "pro": "Pro"
+    }
+  }
+}

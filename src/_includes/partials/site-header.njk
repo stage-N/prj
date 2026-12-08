@@ -1,0 +1,70 @@
+{% set nav = siteNav[locale] or siteNav.ja %}
+<header class="stagen-header" id="stagenHeader">
+  <div class="stagen-header-inner">
+    <a class="stagen-header-logo" href="{{ prefix }}/">
+      <img src="/assets/branding/logo-symbol.svg" alt="" width="28" height="28">
+      <img src="/assets/branding/logo-wordmark.svg" alt="STAGEN" height="24">
+    </a>
+
+    <nav class="stagen-header-nav" aria-label="{{ nav.ariaLabel }}">
+      <button
+        class="stagen-menu-button"
+        type="button"
+        popovertarget="stagen-site-menu"
+        popovertargetaction="toggle"
+        aria-controls="stagen-site-menu"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <span>{{ nav.menuLabel }}</span>
+      </button>
+
+      <ul id="stagen-site-menu" class="stagen-site-menu" popover="auto">
+        <li><a href="{{ prefix }}/"{% if navSection == 'home' %} aria-current="page"{% endif %}>{{ nav.home }}</a></li>
+        <li class="stagen-nav-dropdown">
+          <button
+            class="stagen-dropdown-trigger"
+            type="button"
+            aria-expanded="false"
+            aria-controls="stagen-company-submenu"
+            popovertarget="stagen-company-submenu"
+            {% if navSection == 'security' %}data-current-parent="true"{% endif %}
+          >
+            <span>{{ nav.company }}</span>
+            <svg class="stagen-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <ul id="stagen-company-submenu" class="stagen-dropdown-list">
+            <li><a href="{{ prefix }}/#vision">{{ nav.vision }}</a></li>
+            <li><a href="{{ prefix }}/#roadmap">{{ nav.roadmap }}</a></li>
+            <li><a href="{{ prefix }}/#services">{{ nav.services }}</a></li>
+            <li><a href="{{ prefix }}/#about">{{ nav.about }}</a></li>
+            <li><a href="{{ prefix }}/#purpose">{{ nav.purpose }}</a></li>
+            <li><a href="{{ prefix }}/security-policy/"{% if navSection == 'security' %} aria-current="page"{% endif %}>{{ nav.security }}</a></li>
+          </ul>
+        </li>
+        <li><a href="{{ prefix }}/#products"{% if navSection == 'products' %} data-current-parent="true"{% endif %}>{{ nav.products }}</a></li>
+        <li><a href="{{ prefix }}/message/"{% if navSection == 'message' %} aria-current="page"{% endif %}>{{ nav.message }}</a></li>
+        <li><a href="/blog/"{% if navSection == 'blog' %} aria-current="page"{% endif %}>{{ nav.blog }}</a></li>
+        <li><a href="{{ prefix }}/contact/"{% if navSection == 'contact' %} aria-current="page"{% endif %}>{{ nav.contact }}</a></li>
+        {% if showLangSwitcher %}
+        <li class="stagen-lang-item">
+          <div class="stagen-lang-group" role="group" aria-label="Language">
+            {% for l in site.locales %}
+              {% if l.code == locale %}
+                <span class="stagen-lang-current" aria-current="true">{{ l.label }}</span>
+              {% else %}
+                <a href="{{ pagePath | localePath(l.code) }}" hreflang="{{ l.code }}" lang="{{ l.code }}">{{ l.label }}</a>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </li>
+        {% endif %}
+      </ul>
+    </nav>
+  </div>
+</header>
