@@ -1,0 +1,11 @@
+---
+layout: app.njk
+pagination:
+  data: site.locales
+  size: 1
+  alias: loc
+permalink: "{% if loc.code == 'ja' %}/pulselens/index.html{% else %}/{{ loc.code }}/pulselens/index.html{% endif %}"
+app: "pulselens"
+pageName: index
+eleventyExcludeFromCollections: true
+---

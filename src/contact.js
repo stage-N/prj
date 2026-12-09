@@ -25,6 +25,7 @@ const PRODUCTS = new Set([
   "egov-lens",
   "chotatsu-radar",
   "tradelens",
+  "pulselens",
 ]);
 
 const CATEGORY_LABEL = {

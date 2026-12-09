@@ -34,6 +34,7 @@ const APPS = [
   "egov-lens",
   "chotatsu-radar",
   "tradelens",
+  "pulselens",
 ];
 const PAGES = ["index", "privacy", "support"];
 

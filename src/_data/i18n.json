@@ -89,7 +89,8 @@
           "phraseflow-religion": "Daily Sacred Verse",
           "stillpoint": "Stillpoint",
           "pagepace": "PagePace",
-          "egov-lens": "e-Gov Lens"
+          "egov-lens": "e-Gov Lens",
+          "pulselens": "PulseLens"
         },
         "categorySlugs": [
           "product",
@@ -117,7 +118,8 @@
           "phraseflow-buddhism",
           "phraseflow-christianity",
           "banjem",
-          "newsprism"
+          "newsprism",
+          "pulselens"
         ]
       }
     },
@@ -210,7 +212,8 @@
           "phraseflow-religion": "오늘의 종교 구절",
           "stillpoint": "Stillpoint",
           "pagepace": "PagePace",
-          "egov-lens": "e-Gov Lens"
+          "egov-lens": "e-Gov Lens",
+          "pulselens": "PulseLens"
         },
         "categorySlugs": [
           "product",
@@ -238,7 +241,8 @@
           "phraseflow-buddhism",
           "phraseflow-christianity",
           "banjem",
-          "newsprism"
+          "newsprism",
+          "pulselens"
         ]
       }
     }
@@ -1959,6 +1963,48 @@
         "title": "지원 및 FAQ | TradeLens AI",
         "desc": "TradeLens AI CSV 업로드, MCP 연동, 투자 유의사항 FAQ.",
         "ogTitle": "지원 및 FAQ | TradeLens AI",
+        "ogDesc": ""
+      }
+    }
+  },
+  "pulselens": {
+    "en": {
+      "index": {
+        "title": "PulseLens | 1-Line JS, RAG AI Authoring & Adaptive A2UI Feedback SaaS",
+        "desc": "Embed feedback on any web or mobile platform in one line, author trilingual questions from your RAG docs, and boost completion rates with adaptive A2UI v0.9 flows.",
+        "ogTitle": "PulseLens - Universal A2UI & RAG Feedback SaaS",
+        "ogDesc": "Boost feedback completion rates with per-screen rules, RAG-grounded AI drafting, and adaptive A2UI v0.9."
+      },
+      "privacy": {
+        "title": "Privacy Policy | PulseLens",
+        "desc": "Privacy policy and minimal debug context handling for PulseLens.",
+        "ogTitle": "Privacy Policy | PulseLens",
+        "ogDesc": ""
+      },
+      "support": {
+        "title": "Support & FAQ | PulseLens",
+        "desc": "Platform integration, A2UI optimization, RAG knowledge setup, and billing FAQ for PulseLens.",
+        "ogTitle": "Support & FAQ | PulseLens",
+        "ogDesc": ""
+      }
+    },
+    "ko": {
+      "index": {
+        "title": "PulseLens | 1줄 JS · RAG AI 초안 · A2UI 완료율 최적화 피드백 SaaS",
+        "desc": "어떤 웹·앱 플랫폼에도 1줄로 삽입하고, 화면별 규칙·RAG 기반 한/영/일 AI 초안·A2UI 적응형 UI·세부 통계 리포트를 제공하는 피드백 SaaS입니다.",
+        "ogTitle": "PulseLens - 1줄 JS · RAG AI 초안 · A2UI 피드백 SaaS",
+        "ogDesc": "화면별 맥락 질문과 A2UI 2단계 마이크로 서피스로 피드백 완료율을 극대화하세요."
+      },
+      "privacy": {
+        "title": "개인정보 처리방침 | PulseLens",
+        "desc": "PulseLens 위젯 수집 데이터, RAG 지식 및 AI 처리 정책 안내.",
+        "ogTitle": "개인정보 처리방침 | PulseLens",
+        "ogDesc": ""
+      },
+      "support": {
+        "title": "지원 및 FAQ | PulseLens",
+        "desc": "PulseLens 플랫폼 적용 방법, A2UI, RAG 학습 및 요금제 FAQ.",
+        "ogTitle": "지원 및 FAQ | PulseLens",
         "ogDesc": ""
       }
     }

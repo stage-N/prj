@@ -45,7 +45,8 @@
     "touten": "Touten",
     "phraseflow": "Phrase Flow",
     "banjem": "Banjem",
-    "tradelens": "TradeLens AI"
+    "tradelens": "TradeLens AI",
+    "pulselens": "PulseLens"
   },
   "categorySlugs": [
     "product",
@@ -70,6 +71,7 @@
     "phraseflow-islam",
     "phraseflow-religion",
     "banjem",
-    "tradelens"
+    "tradelens",
+    "pulselens"
   ]
 }
