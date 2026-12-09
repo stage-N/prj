@@ -63,7 +63,8 @@
     "fuzen",
     "forest-school",
     "pagepace",
-    "stock-pulse"
+    "stock-pulse",
+    "tradelens"
   ],
   "clusters": [
     {
@@ -144,7 +145,8 @@
         "fuzen",
         "forest-school",
         "pagepace",
-        "stock-pulse"
+        "stock-pulse",
+        "tradelens"
       ]
     }
   ],
@@ -3030,6 +3032,106 @@
             {
               "q": "무료 플랜으로 무엇을 할 수 있나요?",
               "a": "공개 시세 조회 무제한과 월 3건의 사양서 요약·BCN 300자 제안문 생성, 주 1회 요약 알림을 이용할 수 있습니다."
+            }
+          ]
+        }
+      }
+    },
+    "tradelens": {
+      "slug": "tradelens",
+      "cluster": "learning-invest",
+      "dateModified": "2026-12-09",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web",
+      "isWebApp": true,
+      "webUrl": "https://tradelens.sta3e-n.online",
+      "appStoreUrl": null,
+      "playStoreUrl": null,
+      "githubUrl": "https://github.com/ubermenschjo/tradelens",
+      "ogImage": "https://sta3e-n.com/tradelens/og-image.png",
+      "relatedApps": [
+        "stock-pulse",
+        "zeiro"
+      ],
+      "relatedBlogs": [],
+      "offers": [
+        {
+          "name": "Free Tier (Zero-Token A2UI + Remote MCP)",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "billing": "free"
+        }
+      ],
+      "locales": {
+        "ja": {
+          "name": "TradeLens AI",
+          "oneLiner": "証券会社の実現損益・配当CSVを増分管理し、TradingViewローソク足チャート上で売買判断を現在値から事後検証する最小トークンA2UI＆ユーザー専用Remote MCP対応トレード分析SaaSです（投資助言・勧誘ではありません）。",
+          "targetAudience": "日本株・米国株の個人投資家（現物・信用取引の振り返りとAIエージェント連携）",
+          "pricingSummary": "Free（公開デモ・基本分析・専用MCP連携）",
+          "dataStorage": "ユーザー単位で分離されたCloudflare D1保存。証券会社ログイン情報は非保存。",
+          "compliance": "投資助言・売買推奨を行わない情報可視化・自己振り返りツール",
+          "features": [
+            "CP932/Shift-JIS対応CSV増分アップロード（国内現物・信用・米国株・配当・ALLTYPE整合性検証）",
+            "株式分割・USD/JPY自動補正ローソク足チャート上の売買タイミング事後評価",
+            "LLMトークン0で描画する宣言的A2UI v0.9インターフェースとオンデマンドGeminiコーチング",
+            "Antigravity/Cursor/Claude等と連携しチャートピンを書き戻せるユーザー専用Remote MCP (/mcp)"
+          ],
+          "faqs": [
+            {
+              "q": "TradeLens AIは投資助言サービスですか？",
+              "a": "いいえ。過去の取引履歴の可視化および事後振り返りを支援するツールであり、投資助言や特定銘柄の売買推奨は行いません。"
+            },
+            {
+              "q": "自分のAIエージェントを接続できますか？",
+              "a": "はい。個人用Bearerトークンを発行し、https://tradelens.sta3e-n.online/mcp を登録することで手元のエージェントから分析やチャートピン登録が可能です。"
+            }
+          ]
+        },
+        "en": {
+          "name": "TradeLens AI",
+          "oneLiner": "Minimal-token A2UI v0.9 & Remote MCP trading post-mortem SaaS that imports brokerage realized P&L and dividend CSVs and evaluates past exits against today’s price on split-adjusted candlestick charts. Not investment advice.",
+          "targetAudience": "Individual Japanese and US equity investors seeking objective post-mortem review and personal AI agent MCP integration",
+          "pricingSummary": "Free public demo and personal CSV workspace with Remote MCP",
+          "dataStorage": "User-isolated Cloudflare D1 storage. Never stores brokerage login credentials.",
+          "compliance": "Informational self-review tool only; not investment advice",
+          "features": [
+            "Incremental CSV ingestion with CP932/Shift-JIS auto-decoding and exact partial-fill deduplication",
+            "Split- and FX-adjusted TradingView v5 candlestick hindsight evaluation (T+7/30/90/now)",
+            "Zero-token A2UI v0.9 deterministic rendering plus compressed, D1-cached Gemini coaching",
+            "Per-user Streamable HTTP Remote MCP (/mcp) to connect Antigravity, Cursor, Claude, or Gemini Spark"
+          ],
+          "faqs": [
+            {
+              "q": "Is TradeLens AI investment advice?",
+              "a": "No. It visualizes and evaluates your uploaded trade history for self-reflection only."
+            },
+            {
+              "q": "How does Remote MCP save tokens?",
+              "a": "Charts and behavioral metrics compile with 0 server LLM tokens, and your own MCP client can inspect compact digests and write coaching pins back to TradeLens."
+            }
+          ]
+        },
+        "ko": {
+          "name": "TradeLens AI",
+          "oneLiner": "증권사 실현손익·배당 CSV를 증분 관리하고 캔들스틱 차트 위에서 과거 매매 판단을 현시점 주가로 사후 검증하는 최소 토큰 A2UI v0.9 및 유저 전용 Remote MCP 트레이딩 복기 SaaS입니다. 투자 자문이 아닙니다.",
+          "targetAudience": "일본·미국 주식 개인 투자자 및 본인 AI 에이전트를 연결해 매매를 복기하려는 트레이더",
+          "pricingSummary": "Free 공개 데모 및 개인 CSV 워크스페이스 / Remote MCP 지원",
+          "dataStorage": "사용자별 격리된 Cloudflare D1 저장. 증권사 비밀번호·쿠키 비저장.",
+          "compliance": "과거 거래 시각화 및 자기 복기 도구 (투자 자문·매매 권유 아님)",
+          "features": [
+            "CP932/Shift-JIS 자동 디코딩 및 동일 분할체결 보존·재업로드 중복방지 CSV 파이프라인",
+            "액면분할·환율 보정 TradingView v5 캔들 차트 사후 판정 (나이스/조기 익절·방어손절·저점투매)",
+            "LLM 토큰 0으로 컴파일되는 A2UI v0.9 UI 및 압축 다이제스트 기반 온디맨드 Gemini 코칭",
+            "Antigravity·Cursor·Claude·Gemini Spark에서 직접 분석 후 차트 핀을 등록하는 유저별 Remote MCP (/mcp)"
+          ],
+          "faqs": [
+            {
+              "q": "투자 자문이나 종목 추천을 해주나요?",
+              "a": "아니요. 사용자가 업로드한 과거 거래 내역의 사후 복기 및 객관적 데이터 시각화를 목적으로 합니다."
+            },
+            {
+              "q": "개인 AI 에이전트를 MCP로 연결하면 어떤 점이 좋나요?",
+              "a": "서버 AI 토큰을 쓰지 않고도 본인이 사용하는 에이전트가 거래 내역을 분석해 TradeLens 차트에 직접 코칭 핀을 등록할 수 있습니다."
             }
           ]
         }

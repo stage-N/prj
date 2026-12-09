@@ -24,6 +24,7 @@ const PRODUCTS = new Set([
   "newsprism",
   "egov-lens",
   "chotatsu-radar",
+  "tradelens",
 ]);
 
 const CATEGORY_LABEL = {

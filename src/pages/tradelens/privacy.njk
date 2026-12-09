@@ -1,0 +1,11 @@
+---
+layout: app.njk
+pagination:
+  data: site.locales
+  size: 1
+  alias: loc
+permalink: "{% if loc.code == 'ja' %}/tradelens/privacy.html{% else %}/{{ loc.code }}/tradelens/privacy.html{% endif %}"
+app: "tradelens"
+pageName: privacy
+eleventyExcludeFromCollections: true
+---

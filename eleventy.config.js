@@ -24,6 +24,7 @@ const APPS = [
   "zeiro",
   "egov-lens",
   "chotatsu-radar",
+  "tradelens",
 ];
 
 const LOCALES = [

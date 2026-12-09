@@ -1920,5 +1920,47 @@
         "ogDesc": ""
       }
     }
+  },
+  "tradelens": {
+    "en": {
+      "index": {
+        "title": "TradeLens AI | Trading Post-Mortem Charts, Zero-Token A2UI & Personal MCP",
+        "desc": "Upload realized P&L and dividend CSVs to evaluate past buys and exits against today’s price on interactive charts with minimal-token A2UI and personal Remote MCP. Not investment advice.",
+        "ogTitle": "TradeLens AI - Trading Hindsight & Personal MCP Coach",
+        "ogDesc": "Evaluate historical trading decisions on candlestick charts with zero-token A2UI and your own AI agent via MCP."
+      },
+      "privacy": {
+        "title": "Privacy Policy | TradeLens AI",
+        "desc": "Privacy policy and zero-credential handling for TradeLens AI.",
+        "ogTitle": "Privacy Policy | TradeLens AI",
+        "ogDesc": ""
+      },
+      "support": {
+        "title": "Support & FAQ | TradeLens AI",
+        "desc": "Support, CSV guide, MCP setup, and disclaimer for TradeLens AI.",
+        "ogTitle": "Support & FAQ | TradeLens AI",
+        "ogDesc": ""
+      }
+    },
+    "ko": {
+      "index": {
+        "title": "TradeLens AI | CSV 매매 복기 차트 · 최소 토큰 A2UI & 전용 MCP 코치",
+        "desc": "증권사 실현손익·배당 CSV를 업로드해 매수·매도 시점을 현시점 주가로 사후 검증하고, 최소 토큰 A2UI와 개인 Remote MCP로 AI 코칭을 제공하는 플랫폼입니다.",
+        "ogTitle": "TradeLens AI - 매매 사후검증 차트 & MCP AI 코치",
+        "ogDesc": "어디서 사고 팔았는지 현시점 주가로 검증하고, 본인 AI 에이전트와 MCP로 연동하세요."
+      },
+      "privacy": {
+        "title": "개인정보 처리방침 | TradeLens AI",
+        "desc": "TradeLens AI 개인정보 및 증권사 인증정보 비저장 정책 안내.",
+        "ogTitle": "개인정보 처리방침 | TradeLens AI",
+        "ogDesc": ""
+      },
+      "support": {
+        "title": "지원 및 FAQ | TradeLens AI",
+        "desc": "TradeLens AI CSV 업로드, MCP 연동, 투자 유의사항 FAQ.",
+        "ogTitle": "지원 및 FAQ | TradeLens AI",
+        "ogDesc": ""
+      }
+    }
   }
 }

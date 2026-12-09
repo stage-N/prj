@@ -44,9 +44,14 @@
     "stock-pulse": "StockPulse",
     "touten": "Touten",
     "phraseflow": "Phrase Flow",
-    "banjem": "Banjem"
+    "banjem": "Banjem",
+    "tradelens": "TradeLens AI"
   },
-  "categorySlugs": ["product", "business", "other"],
+  "categorySlugs": [
+    "product",
+    "business",
+    "other"
+  ],
   "productSlugs": [
     "zeical",
     "rakubill",
@@ -64,6 +69,7 @@
     "phraseflow-buddhism",
     "phraseflow-islam",
     "phraseflow-religion",
-    "banjem"
+    "banjem",
+    "tradelens"
   ]
 }

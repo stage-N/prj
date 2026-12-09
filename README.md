@@ -121,6 +121,7 @@ Worker は UTM パラメータを Analytics Engine データセット `utm_click
 | [Forest School](./forest-school/) | Educational game ages 3-5 |
 | [Fuzen](./fuzen/) | Functional thinking — Think in Fuzen |
 | [StockPulse](./stock-pulse/) | Japanese stock portfolio analysis |
+| [TradeLens AI](./tradelens/) | Minimal-token A2UI & Remote MCP trading post-mortem ([Web版](https://tradelens.sta3e-n.online)) |
 | [Touten](./touten/) | Japanese news stance comparison across five national dailies |
 | [Phrase Flow](./phraseflow/) | Daily wisdom quotes with dual perspectives |
 | [Stillpoint](./stillpoint/) | Guided zen reflection with Socratic AI questions |

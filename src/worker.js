@@ -27,6 +27,7 @@ const ACTIVE_APPS = new Set([
   "zeiro",
   "egov-lens",
   "chotatsu-radar",
+  "tradelens",
 ]);
 
 const AI_REFERRER_HOSTS = [

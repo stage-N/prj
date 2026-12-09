@@ -27,6 +27,7 @@ const APPS = [
   { slug: "zeiro", name: "Zeiro (税路)", tagline: "1人法人の統合経理・給与・AI自動仕訳", color: "#15b788" },
   { slug: "egov-lens", name: "e-Gov Lens", tagline: "公文書ZIP/XML/XSLダイレクトビューア＆電子送達", color: "#15b788" },
   { slug: "chotatsu-radar", name: "調達レーダー", tagline: "GEPS・BCN 1人法人向けAI入札・落札相場SaaS", color: "#15b788" },
+  { slug: "tradelens", name: "TradeLens AI", tagline: "売買履歴の事後検証チャート · 最小トークンA2UI · MCPコーチ", color: "#15b788" },
 ];
 
 const SITE = { slug: "assets", name: "STAGEN", tagline: "人が活躍できる場は１つではない", color: "#15b788" };
