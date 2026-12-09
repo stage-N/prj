@@ -3056,10 +3056,22 @@
       "relatedBlogs": [],
       "offers": [
         {
-          "name": "Free Tier (Zero-Token A2UI + Remote MCP)",
+          "name": "Free Tier (Zero-Token A2UI + Read-Only MCP)",
           "price": "0",
           "priceCurrency": "JPY",
           "billing": "free"
+        },
+        {
+          "name": "TradeLens AI Pro Monthly",
+          "price": "1480",
+          "priceCurrency": "JPY",
+          "billing": "monthly"
+        },
+        {
+          "name": "TradeLens AI Pro Yearly (2 Months Free)",
+          "price": "14800",
+          "priceCurrency": "JPY",
+          "billing": "yearly"
         }
       ],
       "locales": {
@@ -3067,7 +3079,7 @@
           "name": "TradeLens AI",
           "oneLiner": "証券会社の実現損益・配当CSVを増分管理し、TradingViewローソク足チャート上で売買判断を現在値から事後検証する最小トークンA2UI＆ユーザー専用Remote MCP対応トレード分析SaaSです（投資助言・勧誘ではありません）。",
           "targetAudience": "日本株・米国株の個人投資家（現物・信用取引の振り返りとAIエージェント連携）",
-          "pricingSummary": "Free（公開デモ・基本分析・専用MCP連携）",
+          "pricingSummary": "Free ¥0（200約定・AI月3回・読取MCP2種） / Pro ¥1,480/月・¥14,800/年（無制限保存・AI日30回全モデル・全7種MCP）",
           "dataStorage": "ユーザー単位で分離されたCloudflare D1保存。証券会社ログイン情報は非保存。",
           "compliance": "投資助言・売買推奨を行わない情報可視化・自己振り返りツール",
           "features": [
@@ -3091,7 +3103,7 @@
           "name": "TradeLens AI",
           "oneLiner": "Minimal-token A2UI v0.9 & Remote MCP trading post-mortem SaaS that imports brokerage realized P&L and dividend CSVs and evaluates past exits against today’s price on split-adjusted candlestick charts. Not investment advice.",
           "targetAudience": "Individual Japanese and US equity investors seeking objective post-mortem review and personal AI agent MCP integration",
-          "pricingSummary": "Free public demo and personal CSV workspace with Remote MCP",
+          "pricingSummary": "Free ¥0 (200 fills, 3 AI calls/mo, 2 MCP tools) / Pro ¥1,480/mo · ¥14,800/yr (unlimited fills/sync, 30 AI calls/day, all 7 MCP tools)",
           "dataStorage": "User-isolated Cloudflare D1 storage. Never stores brokerage login credentials.",
           "compliance": "Informational self-review tool only; not investment advice",
           "features": [
@@ -3115,7 +3127,7 @@
           "name": "TradeLens AI",
           "oneLiner": "증권사 실현손익·배당 CSV를 증분 관리하고 캔들스틱 차트 위에서 과거 매매 판단을 현시점 주가로 사후 검증하는 최소 토큰 A2UI v0.9 및 유저 전용 Remote MCP 트레이딩 복기 SaaS입니다. 투자 자문이 아닙니다.",
           "targetAudience": "일본·미국 주식 개인 투자자 및 본인 AI 에이전트를 연결해 매매를 복기하려는 트레이더",
-          "pricingSummary": "Free 공개 데모 및 개인 CSV 워크스페이스 / Remote MCP 지원",
+          "pricingSummary": "Free ¥0 (200건·AI 월 3회·MCP 2종) / Pro ¥1,480/월·¥14,800/년 (무제한 저장·AI 일 30회 전 모델·MCP 7종)",
           "dataStorage": "사용자별 격리된 Cloudflare D1 저장. 증권사 비밀번호·쿠키 비저장.",
           "compliance": "과거 거래 시각화 및 자기 복기 도구 (투자 자문·매매 권유 아님)",
           "features": [
