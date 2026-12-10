@@ -1970,40 +1970,40 @@
   "pulselens": {
     "en": {
       "index": {
-        "title": "PulseLens | 1-Line JS, RAG AI Authoring & Adaptive A2UI Feedback SaaS",
-        "desc": "Embed feedback on any web or mobile platform in one line, author trilingual questions from your RAG docs, and boost completion rates with adaptive A2UI v0.9 flows.",
-        "ogTitle": "PulseLens - Universal A2UI & RAG Feedback SaaS",
-        "ogDesc": "Boost feedback completion rates with per-screen rules, RAG-grounded AI drafting, and adaptive A2UI v0.9."
+        "title": "PulseLens | One <10KB Cookie-less Script for Web Analytics (What) + A2UI Feedback (Why)",
+        "desc": "Combine cookie-less traffic analytics & AI search referrer tracking (What) with RAG-grounded trilingual A2UI micro-surveys (Why) in a single lightweight script.",
+        "ogTitle": "PulseLens - Cookie-less Analytics (What) + A2UI Feedback (Why)",
+        "ogDesc": "Track PV, UV, AI search referrals, and per-screen drop-offs, then trigger adaptive A2UI feedback to learn why—EN/JA/KO ready."
       },
       "privacy": {
         "title": "Privacy Policy | PulseLens",
-        "desc": "Privacy policy and minimal debug context handling for PulseLens.",
+        "desc": "Privacy policy, cookie-less zero-IP analytics design, and consent-gated debug context handling for PulseLens.",
         "ogTitle": "Privacy Policy | PulseLens",
         "ogDesc": ""
       },
       "support": {
         "title": "Support & FAQ | PulseLens",
-        "desc": "Platform integration, A2UI optimization, RAG knowledge setup, and billing FAQ for PulseLens.",
+        "desc": "Cookie-less analytics, Silent Mode, AI search referrers, A2UI optimization, public stats (/s/:slug), and billing FAQ for PulseLens.",
         "ogTitle": "Support & FAQ | PulseLens",
         "ogDesc": ""
       }
     },
     "ko": {
       "index": {
-        "title": "PulseLens | 1줄 JS · RAG AI 초안 · A2UI 완료율 최적화 피드백 SaaS",
-        "desc": "어떤 웹·앱 플랫폼에도 1줄로 삽입하고, 화면별 규칙·RAG 기반 한/영/일 AI 초안·A2UI 적응형 UI·세부 통계 리포트를 제공하는 피드백 SaaS입니다.",
-        "ogTitle": "PulseLens - 1줄 JS · RAG AI 초안 · A2UI 피드백 SaaS",
-        "ogDesc": "화면별 맥락 질문과 A2UI 2단계 마이크로 서피스로 피드백 완료율을 극대화하세요."
+        "title": "PulseLens | 1줄(<10KB) 쿠키리스 방문 통계(What) + AI 검색 유입 + A2UI 피드백(Why)",
+        "desc": "쿠키 없는 웹 방문 통계·AI 검색(ChatGPT/Perplexity/Claude) 유입 추적과 화면별 RAG AI 초안·A2UI 피드백을 1줄 경량 스크립트로 통합하세요.",
+        "ogTitle": "PulseLens - 쿠키리스 방문 통계(What) × A2UI 피드백(Why)",
+        "ogDesc": "PV/UV/이탈률/AI 유입 분석부터 A2UI 이탈 원인 수집, 공개 통계(/s/:slug), 주간 리포트까지 1줄로 해결합니다."
       },
       "privacy": {
         "title": "개인정보 처리방침 | PulseLens",
-        "desc": "PulseLens 위젯 수집 데이터, RAG 지식 및 AI 처리 정책 안내.",
+        "desc": "PulseLens 쿠키리스·무(無)IP 방문 통계, 위젯 수집 데이터, RAG 지식 및 AI 처리 정책 안내.",
         "ogTitle": "개인정보 처리방침 | PulseLens",
         "ogDesc": ""
       },
       "support": {
         "title": "지원 및 FAQ | PulseLens",
-        "desc": "PulseLens 플랫폼 적용 방법, A2UI, RAG 학습 및 요금제 FAQ.",
+        "desc": "PulseLens 쿠키리스 분석, Silent Mode, A2UI, 공개 통계(/s/:slug) 및 요금제 FAQ.",
         "ogTitle": "지원 및 FAQ | PulseLens",
         "ogDesc": ""
       }

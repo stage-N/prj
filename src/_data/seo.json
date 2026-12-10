@@ -3155,7 +3155,7 @@
     "pulselens": {
       "slug": "pulselens",
       "cluster": "business-tax",
-      "dateModified": "2026-12-09",
+      "dateModified": "2026-12-10",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, iOS, Android",
       "isWebApp": true,
@@ -3171,7 +3171,7 @@
       "relatedBlogs": [],
       "offers": [
         {
-          "name": "Free Tier (Global Static Form)",
+          "name": "Free Tier (10,000 Cookie-less PV/mo + Global Form)",
           "price": "0",
           "priceCurrency": "JPY",
           "billing": "free"
@@ -3192,73 +3192,73 @@
       "locales": {
         "ja": {
           "name": "PulseLens",
-          "oneLiner": "どんなWeb・アプリにも1行JSまたはHeadless APIで組み込め、画面別フィードバック設定・RAGサービス学習に基づく日英韓AI草案・A2UI v0.9適応型UIによる回答率向上・詳細統計分析を提供するフィードバックSaaSです。",
-          "targetAudience": "Webサービス・SaaS・モバイルアプリの開発チーム、1人法人プロダクト運営者",
-          "pricingSummary": "Free ¥0（全画面共通フォーム1つ・月100件・30日保管） / Pro ¥1,980/月・¥19,800/年（画面別50ルール・RAG AI草案・A2UI適応型UI・詳細統計・ホワイトラベル・Webhook・全MCP）",
-          "dataStorage": "Shadow DOMでスタイル隔離し、評価・選択チップ・任意コメントのみをプロジェクト単位でCloudflare D1に保存。",
-          "compliance": "特定商取引法に基づく表記・Stripe適格請求書対応・同意ベース最小コンテキスト収集",
+          "oneLiner": "1行の軽量スクリプト（<10KB gzip）でクッキーレス訪問解析・AI検索(ChatGPT/Perplexity/Claude)流入計測（What）と、RAG AI草案・A2UI適応型フィードバック（Why）を一元化するSaaSです。",
+          "targetAudience": "Webサービス・SaaS・コンテンツサイト運営者、1人法人プロダクト開発チーム",
+          "pricingSummary": "Free ¥0（月10,000 PV・AI検索流入計測・グローバルフォーム・公開統計/s/:slug・月100回答） / Pro ¥1,980/月・¥19,800/年（月200,000 PV・画面別50ルール・RAG AI草案・A2UI適応型UI・離脱連動・週次メールダイジェスト・全7 MCP）",
+          "dataStorage": "Cookie・個人IPを保存せず日次ソルトハッシュで訪問集計し、フィードバック回答のみCloudflare D1へプロジェクト分離保存。",
+          "compliance": "Cookieレス設計（同意バナー不要）・特定商取引法に基づく表記・Stripe適格請求書対応",
           "features": [
-            "Shadow DOM内蔵の超軽量JSウィジェット（<6KB gzip）＆React/Expo/Flutter向けHeadless A2UI REST API",
-            "URL（exact/prefix/glob/regex）およびScreen Key別の画面ターゲティング＆スマートトリガー（Pro）",
-            "サービス知識（RAG: URL・Markdown・FAQ）学習による日・英・韓3言語AI質問草案生成＆ドキュメント乖離検知（Pro）",
-            "A2UI v0.9 2ステップ適応型マイクロサーフェスによる完了率向上＆静的フォームとのA/Bリフト計測（Pro）"
+            "1行(<10KB gzip)スクリプトでCookieレスPV/UV・滞在時間・直帰率・AI検索流入を自動集計（サイレントモード対応）",
+            "画面別What+Why統合テーブル＆高離脱画面への「A2UIで離脱理由を聞く」1クリック導線（Pro）",
+            "サービス知識（RAG）学習によるEN/JA/KO AI質問草案・A2UI v0.9 2ステップ適応型UI・週次ダイジェスト（Pro）",
+            "登録不要URLプレイグラウンド、公開統計ページ(/s/:slug)、Remote MCP (/mcp) 7ツール連携"
           ],
           "faqs": [
             {
               "q": "どのようなプラットフォームに導入できますか？",
-              "a": "WebサイトやReact/Next/VueのSPAにはscriptタグ1行で導入でき、ExpoやFlutterなどには同一のA2UI JSONを返すHeadless REST APIを利用できます。"
+              "a": "HTML・WordPress・React/Next/Vueにはscriptタグ1行（analytics専用data-widget='off'対応）で導入でき、ExpoやFlutterにはHeadless A2UI REST APIを提供します。"
             },
             {
               "q": "FreeプランとProプランの主な違いは何ですか？",
-              "a": "Freeは全画面共通の静的フォーム1つ・月100件まで利用可能です。Pro（¥1,980/月）では画面別ルール設定、RAGサービス学習とAI草案、A2UI適応型UIと完了率比較、詳細統計、ホワイトラベル、Slack通知、全MCPツールが解放されます。"
+              "a": "Freeは月10,000 PVのクッキーレス解析・AI検索流入計測・公開統計(/s/:slug)・グローバルフォーム1つが無料です。Pro（¥1,980/月）では月200,000 PV、画面別ルール、RAG AI草案、A2UI適応型UI、週次メールダイジェスト、全7 MCPツールが解放されます。"
             }
           ]
         },
         "en": {
           "name": "PulseLens",
-          "oneLiner": "Universal 1-line JS and Headless A2UI v0.9 feedback SaaS with per-screen rule targeting, RAG-grounded trilingual (EN/JA/KO) AI survey authoring, adaptive 2-step completion optimization, and detailed analytics.",
-          "targetAudience": "SaaS builders, web/mobile product teams, and solo-founder studios seeking higher feedback completion rates",
-          "pricingSummary": "Free ¥0 (1 global static form, 100 responses/mo, 30-day retention) / Pro ¥1,980/mo · ¥19,800/yr (50 screen rules, RAG AI drafting, adaptive A2UI & A/B lift, detailed reports, white-label, webhooks, full MCP)",
-          "dataStorage": "CSS-isolated Shadow DOM widget storing responses and optional consent-gated debug context per project in Cloudflare D1.",
-          "compliance": "Consent-gated debug metadata, Japanese commercial disclosure, and Stripe qualified invoice support",
+          "oneLiner": "One <10KB gzip script uniting cookie-less web & AI search analytics (What) with RAG-grounded trilingual A2UI v0.9 micro-surveys (Why) to explain and fix user drop-offs.",
+          "targetAudience": "SaaS founders, web/mobile product teams, and builders replacing heavy cookie-banner analytics",
+          "pricingSummary": "Free ¥0 (10,000 PV/mo, AI search referrers, public /s/:slug stats, 1 global form, 100 responses/mo) / Pro ¥1,980/mo · ¥19,800/yr (200,000 PV/mo, 50 screen rules, RAG AI authoring, adaptive A2UI, weekly digest, all 7 MCP tools)",
+          "dataStorage": "Cookie-less daily-salted hashing with zero IP storage on Cloudflare D1 & Analytics Engine, plus Shadow DOM widget isolation.",
+          "compliance": "Cookie-less GDPR/privacy-friendly telemetry, consent-gated debug context, Stripe qualified invoices",
           "features": [
-            "Zero-dependency <6KB gzip Shadow DOM JS SDK with automatic SPA route detection plus Headless A2UI REST API for mobile apps",
-            "Per-screen URL (exact/prefix/glob/regex) & Screen Key targeting with delay, scroll, JS error, and event triggers (Pro)",
-            "Service Knowledge (RAG) ingestion from URLs/Markdown/FAQs for trilingual EN/JA/KO AI drafting and doc-gap detection (Pro)",
-            "Adaptive 2-step A2UI v0.9 micro-surfaces with 0 runtime LLM latency and Static vs A2UI A/B completion lift tracking (Pro)"
+            "Single <10KB gzip script tracking PV, UV, active dwell, bounce rate, UTM campaigns, and AI search referrers without cookies (Silent Mode supported)",
+            "Unified What + Why table linking per-screen drop-offs directly to 1-click A2UI root-cause surveys (Pro)",
+            "RAG knowledge ingestion, EN/JA/KO AI survey authoring, adaptive A2UI v0.9 flows, and weekly executive email digests (Pro)",
+            "Instant No-Signup URL Playground, opt-in public stats (/s/:slug), and 7 Remote MCP tools for Cursor/Antigravity"
           ],
           "faqs": [
             {
               "q": "Which platforms can use PulseLens?",
-              "a": "Embed in one script tag on any website or SPA (React, Next.js, Vue, WordPress), or call the identical Headless A2UI REST API from Expo, React Native, or Flutter."
+              "a": "Embed one script tag on any website or SPA (with optional data-widget='off' for analytics-only Silent Mode), or call the Headless A2UI REST API from Expo, React Native, or Flutter."
             },
             {
               "q": "How does Pro differentiate from Free?",
-              "a": "Free covers a single global static form up to 100 responses/month. Pro unlocks per-screen targeting rules, RAG AI survey drafting, adaptive A2UI flows with A/B lift analytics, detailed reports, white-label branding, webhooks, and full Remote MCP tools."
+              "a": "Free includes 10,000 cookie-less PV/month, AI search referral tracking, public stats (/s/:slug), and 1 global feedback form. Pro (¥1,980/mo) unlocks 200,000 PV/month, per-screen rules, RAG AI authoring, adaptive A2UI with A/B lift, weekly digest emails, and all 7 MCP tools."
             }
           ]
         },
         "ko": {
           "name": "PulseLens",
-          "oneLiner": "어떤 웹·앱 플랫폼에도 1줄 JS 또는 Headless API로 즉시 적용하고, 화면별 규칙 설정·서비스 지식(RAG) 기반 한/영/일 AI 초안 작성·A2UI v0.9 적응형 UI로 응답 완료율을 높이며 세부 통계를 제공하는 피드백 SaaS입니다.",
-          "targetAudience": "웹 서비스, SaaS, 모바일 앱 개발팀 및 1인 프로덕트 운영자",
-          "pricingSummary": "Free ¥0 (전체 공통 정적 폼 1개·월 100건·30일 보관) / Pro ¥1,980/월·¥19,800/년 (화면별 50규칙·RAG AI 초안·A2UI 적응형 UI·세부 통계·화이트라벨·Webhook·전체 MCP)",
-          "dataStorage": "Shadow DOM 기반 CSS 격리 및 동의 기반 최소 디버그 컨텍스트만 프로젝트 단위로 Cloudflare D1에 분리 저장합니다.",
-          "compliance": "동의 기반 컨텍스트 수집, 일본 특정상거래법 표기 및 Stripe 적격청구서 지원",
+          "oneLiner": "1줄(<10KB gzip) 경량 스크립트로 쿠키리스 웹 방문 통계·AI 검색 유입 추적(What)과 RAG 기반 한/영/일 A2UI v0.9 적응형 피드백(Why)을 통합한 제품 인텔리전스 SaaS입니다.",
+          "targetAudience": "웹 서비스, SaaS, 모바일 앱 개발팀 및 쿠키 배너 없는 경량 분석을 원하는 운영자",
+          "pricingSummary": "Free ¥0 (월 10,000 PV·AI 검색 유입·공개 통계 /s/:slug·공통 폼 1개·월 100건) / Pro ¥1,980/월·¥19,800/년 (월 200,000 PV·화면별 50규칙·RAG AI 초안·A2UI·주간 리포트 이메일·전체 7개 MCP 도구)",
+          "dataStorage": "쿠키·원본 IP 저장 없이 일일 솔트 해시로 방문 통계를 집계하며, Shadow DOM 격리 위젯 응답을 Cloudflare D1에 안전하게 저장합니다.",
+          "compliance": "쿠키리스 프라이버시 친화 설계, 동의 기반 디버그 컨텍스트 수집, 일본 특정상거래법 표기 및 Stripe 적격청구서 지원",
           "features": [
-            "6KB gzip 이하 초경량 Shadow DOM JS 위젯(SPA 라우트 자동 감지) 및 Expo·Flutter용 Headless A2UI REST API",
-            "URL 패턴(exact/prefix/glob/regex) 및 Screen Key별 화면 타겟팅과 스마트 트리거(체류시간·스크롤·에러 감지) (Pro)",
-            "서비스 지식(RAG: URL·Markdown·FAQ) 학습 기반 한/영/일 3개국어 AI 초안 작성 및 문서 갭 자동 탐지 (Pro)",
-            "런타임 LLM 지연 없는 A2UI v0.9 2단계 적응형 서피스 및 정적 폼 대비 완료율 리프트(A/B) 분석 (Pro)"
+            "쿠키 없는 PV/UV, 체류 시간, 이탈률, UTM 및 AI 검색 유입(ChatGPT·Perplexity·Claude·Gemini) 추적 (Silent Mode 지원)",
+            "화면별 What + Why 통합 테이블에서 고이탈 페이지에 1클릭 A2UI 이탈 원인 조사 즉시 배포 (Pro)",
+            "RAG 문서 학습 기반 한/영/일 AI 질문 초안, A2UI v0.9 적응형 UI 및 주간 경영 다이제스트 이메일 발송 (Pro)",
+            "무가입 URL 플레이그라운드, 공개 통계 페이지(/s/:slug), Cursor/Antigravity용 Remote MCP 7종 연동"
           ],
           "faqs": [
             {
               "q": "어떤 플랫폼에 적용할 수 있나요?",
-              "a": "웹/SPA에는 script 태그 1줄로 즉시 삽입되며, 모바일 앱(Expo·React Native·Flutter)에서는 동일한 A2UI JSON을 반환하는 Headless REST API로 연동할 수 있습니다."
+              "a": "웹/SPA에는 script 태그 1줄(방문통계 전용 data-widget='off' 지원)로 즉시 적용되며, Expo·Flutter 등 모바일 앱에서는 동일한 A2UI JSON을 반환하는 Headless REST API로 연동할 수 있습니다."
             },
             {
-              "q": "Free와 Pro 플랜의 가장 큰 차이는 무엇인가요?",
-              "a": "Free는 서비스 전체 단일 정적 폼과 월 100건 수집을 제공합니다. Pro(¥1,980/월)에서는 화면별 맞춤 규칙, RAG 기반 AI 초안 생성, A2UI 적응형 UI 및 완료율 리프트 분석, 세부 통계 리포트, 화이트라벨, Slack 알림, 전체 MCP 도구가 열립니다."
+              "q": "Free와 Pro 플랜의 차이는 무엇인가요?",
+              "a": "Free는 월 10,000 PV 쿠키리스 통계, AI 검색 유입 추적, 공개 통계(/s/:slug), 공통 폼 1개가 무료입니다. Pro(¥1,980/월)에서는 월 200,000 PV, 화면별 맞춤 규칙, RAG AI 초안, A2UI 완료율 최적화, 주간 이메일 리포트, 전체 7개 MCP 도구가 제공됩니다."
             }
           ]
         }
