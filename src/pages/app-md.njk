@@ -23,6 +23,10 @@ eleventyExcludeFromCollections: true
 {% endif -%}
 {% if appData.playStoreUrl %}- **Google Play:** {{ appData.playStoreUrl }}
 {% endif -%}
+{% if appData.chromeWebStoreUrl %}- **Chrome Web Store:** {{ appData.chromeWebStoreUrl }}
+{% endif -%}
+{% if appData.firefoxAddonsUrl %}- **Firefox Add-ons:** {{ appData.firefoxAddonsUrl }}
+{% endif -%}
 - **GitHub:** {{ appData.githubUrl }}
 - **Privacy Policy:** https://sta3e-n.com/{{ appSlug }}/privacy.html
 - **Support & FAQ:** https://sta3e-n.com/{{ appSlug }}/support.html

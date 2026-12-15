@@ -121,7 +121,14 @@ function buildFaqSchema(faqs) {
 function buildSoftwareApp(appData, locale, seo) {
   const locData = appData.locales?.[locale] || appData.locales?.ja || {};
   const lpUrl = localizedUrl(`/${appData.slug}/`, locale);
-  const sameAs = [appData.webUrl, appData.appStoreUrl, appData.playStoreUrl, appData.githubUrl].filter(Boolean);
+  const sameAs = [
+    appData.webUrl,
+    appData.appStoreUrl,
+    appData.playStoreUrl,
+    appData.chromeWebStoreUrl,
+    appData.firefoxAddonsUrl,
+    appData.githubUrl,
+  ].filter(Boolean);
 
   const offers = (appData.offers || []).map((o) => {
     const offer = {
