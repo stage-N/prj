@@ -2932,13 +2932,15 @@
     "chotatsu-radar": {
       "slug": "chotatsu-radar",
       "cluster": "business-tax",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-17",
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web",
+      "operatingSystem": "Web, Chrome, Firefox",
       "isWebApp": true,
       "webUrl": "https://radar.sta3e-n.online",
       "appStoreUrl": null,
       "playStoreUrl": null,
+      "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/%E8%AA%BF%E9%81%94%E3%83%AC%E3%83%BC%E3%83%80%E3%83%BC-%E2%80%94-geps%E3%83%BBbcn-%E8%90%BD%E6%9C%AD%E7%9B%B8%E5%A0%B4%EF%BC%8630/klacmooclfffjkiahaahdkjejgalcdnk",
+      "firefoxAddonsUrl": "https://addons.mozilla.org/en-US/firefox/addon/%E8%AA%BF%E9%81%94%E3%83%AC%E3%83%BC%E3%83%80%E3%83%BC-geps-bcn-%E8%90%BD%E6%9C%AD%E7%9B%B8%E5%A0%B4-300%E5%AD%97%E6%8F%90%E6%A1%88%E6%94%AF%E6%8F%B4/",
       "githubUrl": null,
       "ogImage": "https://sta3e-n.com/chotatsu-radar/og-image.png",
       "relatedApps": [
